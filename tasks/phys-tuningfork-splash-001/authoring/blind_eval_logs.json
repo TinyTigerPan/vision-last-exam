@@ -1,0 +1,22 @@
+{
+  "task_id": "phys-tuningfork-splash-001",
+  "evaluation_setting": "strictly airgapped (web_search=0, no network access, no external files; full local Python, OpenCV, NumPy, SciPy, FFmpeg, and frame inspection enabled inside isolated workspace; identical 8 live clips with 8-frame black separators before shortening black separators to 3 frames for contact-sheet sampling)",
+  "ground_truth": [6, 2, 5, 8, 7, 3, 1, 4],
+  "runs": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "reward": 0,
+      "valid_permutation": true,
+      "exact_positions_correct": 1,
+      "adjacent_transitions_correct": 0,
+      "kendall_concordant_pairs": 20,
+      "kendall_total_pairs": 28,
+      "continuous_kendall_fraction": 0.7143,
+      "kendall_tau": 0.4286,
+      "prediction": [5, 7, 6, 3, 2, 1, 8, 4],
+      "runtime_minutes_approx": 19,
+      "failure_attribution": "Zero schema, formatting, or timeout errors (~19 min local Python/OpenCV analysis using grayscale thresholding, connected-component droplet tracking, and trajectory inspection). Produced a valid permutation with high/very-high stated confidence on 6/7 transitions, yet scored reward=0 (only 1/8 exact positions and 0/7 true adjacent transitions). Failure was purely physical/visual reasoning: the model assumed all clips sampled a single monotonic parabolic trajectory and sorted each clip's single longest tracklet by velocity slope (up-left -> horizontal -> down-left), failing to disentangle the multiple overlapping splash waves (D1, D2, S05/D3b, D4) and cross-gap ballistic identity links across the unshown 4-7 frame gaps—consequently interleaving Wave 1 (clips 6, 2, 5, 8) with Wave 2 (clips 7, 3, 1, 4) and misplacing clip 8 (T4) between clips 1 (T7) and 4 (T8) despite rating 1->8 and 8->4 as very high confidence."
+    }
+  ]
+}

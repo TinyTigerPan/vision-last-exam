@@ -1,10 +1,10 @@
-The silent video `/workspace/input.mp4` is 960x540 at 30 fps. It contains eight live clips of the same tuning-fork-in-water splash recording. The clips are separated by short black gaps and are numbered 1 through 8 by their appearance order in the input video. Audio is absent.
+The silent video `/workspace/input.mp4` is 640x540 at 30 fps. It contains eight short clips cut from one continuous stationary-camera slow-motion recording of water droplets ejected from a vibrating tuning fork in a glass bowl. The clips are separated by short all-black gaps and are numbered 1 through 8 by their appearance order in the input video. Audio is absent.
 
-The eight clips were cut from one continuous slow-motion recording and then shuffled. Using only visible droplet trajectories, water-surface evolution, and the fork's visible interaction with the water, recover the clips' original temporal order from earliest to latest in the source recording.
+In every clip, the interior of the water bowl is covered by a solid black elliptical mask, leaving only the rim edge and the airborne splash droplets visible above and beside the bowl. The eight clips were extracted as non-overlapping equal-length windows separated by unshown inter-clip temporal gaps of varying duration, and then randomly shuffled.
 
-A clip that begins earlier in the source recording must appear earlier in your answer, even when two clips overlap in time. Do not use the order in which clips appear in `/workspace/input.mp4` as a guess. Treat the black gaps as separators, not as clips.
+Using only the visible airborne droplet trajectories, recover the eight clips' original chronological order from earliest to latest in the source recording. Treat the black gaps strictly as separators, not as clips, and do not use clip appearance order as a guess.
 
-Write the answer to `/workspace/answer.json` using exactly this schema:
+Write your answer to `/workspace/answer.json` as a JSON object with exactly one top-level key `"ascending_order"` and no extra keys:
 
 ```json
 {
@@ -12,4 +12,7 @@ Write the answer to `/workspace/answer.json` using exactly this schema:
 }
 ```
 
-`ascending_order` must be a permutation of `[1, 2, 3, 4, 5, 6, 7, 8]`, listed from the earliest source clip to the latest source clip.
+Requirements:
+- `ascending_order` must be a permutation of the integers `1` through `8`, listed from the earliest source clip to the latest source clip.
+- No duplicate JSON keys, whitespace-padded keys, or extra fields are permitted.
+- Grading is strict binary `{0, 1}`: `reward = 1` if and only if all eight clip IDs match the exact chronological order.
