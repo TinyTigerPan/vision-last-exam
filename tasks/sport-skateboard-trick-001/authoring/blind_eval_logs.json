@@ -1,0 +1,48 @@
+{
+  "task_id": "sport-skateboard-trick-001",
+  "evaluation_setting": "airgapped (web_search=0, no network access, local Python/OpenCV/FFmpeg/frame inspection enabled)",
+  "runs": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "reward": 0,
+      "correct": 5,
+      "total": 10,
+      "accuracy": 0.5,
+      "predictions": {
+        "clip_01": "hardflip",
+        "clip_02": "heelflip",
+        "clip_03": "kickflip",
+        "clip_04": "inward_heelflip",
+        "clip_05": "varial_kickflip",
+        "clip_06": "kickflip",
+        "clip_07": "kickflip",
+        "clip_08": "kickflip",
+        "clip_09": "360_flip",
+        "clip_10": "heelflip"
+      },
+      "failure_attribution": "Zero schema, formatting, or timeout errors (~65 min full-59.94fps frame extraction and board orientation analysis). Scored 5/10 (50.0%, reward=0): solved both pure flips (clip_07 kickflip, clip_10 heelflip) and 3 coupled flips (clip_01 hardflip, clip_05 varial_kickflip, clip_09 360_flip), confirming full comprehension of stance-normalized definitions, but failed 5/8 coupled SO(3) roll+yaw tricks: missed both inward_heelflip clips (clip_02 predicted heelflip, clip_03 predicted kickflip), inverted roll polarity under 180-deg backside yaw on clip_04 (varial_kickflip -> inward_heelflip), missed the 360-deg backside yaw on clip_06 (360_flip -> kickflip despite citing clip_06 as high confidence), and missed the 180-deg frontside yaw on clip_08 (hardflip -> kickflip)."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "reward": 0,
+      "correct": 1,
+      "total": 10,
+      "accuracy": 0.1,
+      "predictions": {
+        "clip_01": "kickflip",
+        "clip_02": "varial_kickflip",
+        "clip_03": "heelflip",
+        "clip_04": "hardflip",
+        "clip_05": "inward_heelflip",
+        "clip_06": "kickflip",
+        "clip_07": "heelflip",
+        "clip_08": "kickflip",
+        "clip_09": "360_flip",
+        "clip_10": "hardflip"
+      },
+      "failure_attribution": "Zero schema, formatting, or timeout errors (~22 min FFmpeg/PIL phase-frame extraction and orientation review). Scored 1/10 (10.0%, below 16.7% 6-class chance, reward=0): inverted kickflip vs heelflip roll polarity even on pure flips (clip_07 kickflip -> heelflip, clip_10 heelflip -> hardflip) and failed 7/8 coupled 3D SO(3) roll+yaw tricks."
+    }
+  ]
+}

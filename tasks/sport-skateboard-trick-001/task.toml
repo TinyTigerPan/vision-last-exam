@@ -1,0 +1,43 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/sport-skateboard-trick-001"
+version = "0.1.0"
+description = "Classify ten waist-down 59.94 fps normal-speed flatground skateboarding clips across six stance-normalized 3D SO(3) rigid-body flip-trick classes."
+keywords = ["vle", "superhuman-vision", "super-decoding", "skateboarding", "3d-rotation", "so3", "sport"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "youtube"
+source_id = "7bPASLJ9jco,7AyCEMc7nDU,FINdp77sens"
+source_license = "YouTube-Standard-Academic-Research"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1280x720"
+video_fps = 59.94
+video_duration_sec = 18.02
+clip_count = 10
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 10/10 flatground skateboarding clips match exact 6-class 3D flip-trick ground truth"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
