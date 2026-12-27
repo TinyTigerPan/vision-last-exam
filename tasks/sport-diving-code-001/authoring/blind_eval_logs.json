@@ -1,0 +1,48 @@
+{
+  "task_id": "sport-diving-code-001",
+  "evaluation_setting": "airgapped (web_search=0, no network access, local Python/OpenCV/FFmpeg/frame inspection enabled)",
+  "runs": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "reward": 0,
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0,
+      "predictions": {
+        "clip_01": "105C",
+        "clip_02": "205C",
+        "clip_03": "205C",
+        "clip_04": "105C",
+        "clip_05": "205C",
+        "clip_06": "614B",
+        "clip_07": "103C",
+        "clip_08": "103B",
+        "clip_09": "614B",
+        "clip_10": "205C"
+      },
+      "failure_attribution": "Zero schema, syntax, or timeout errors (~58 min frame-by-frame inspection; 10/10 valid World Aquatics FINA code syntax). Scored 0/10 (0.0%, reward=0): completely failed to detect longitudinal twists on all 7/7 twisting dives (predicting 105C for 5156B/5154B, 205C for 5253B/5255B, 614B for 6243D/6245D, and 103B for 5337D), severely undercounted high-RPM somersaults on all 3/3 non-twisting dives (103C vs 109C, 205C vs 207B, 205C vs 407C), and misidentified inward vs back takeoff on clip_05 and armstand back vs forward pitch on clip_06/clip_09."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "reward": 0,
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0,
+      "predictions": {
+        "clip_01": "105B",
+        "clip_02": "205B",
+        "clip_03": "205B",
+        "clip_04": "105B",
+        "clip_05": "105C",
+        "clip_06": "614B",
+        "clip_07": "107C",
+        "clip_08": "305A",
+        "clip_09": "6142D",
+        "clip_10": "205B"
+      },
+      "failure_attribution": "Zero schema, syntax, or timeout errors (~33 min frame-by-frame inspection; 10/10 valid World Aquatics code syntax). Scored 0/10 (0.0%, reward=0): missed longitudinal twists on 6/7 twisting dives and severely undercounted twists on clip_09 (6142D vs 6245D); systematically undercounted rapid somersaults by 1 full revolution on all 3/3 non-twisting dives (107C vs 109C, 205B vs 207B, 105C vs 407C) and confused inward vs forward takeoff on clip_05."
+    }
+  ]
+}

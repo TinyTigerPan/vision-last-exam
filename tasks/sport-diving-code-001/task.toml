@@ -1,0 +1,43 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/sport-diving-code-001"
+version = "0.1.0"
+description = "Decode exact official World Aquatics (FINA) dive codes across ten uncut 50 fps full-speed 3 m springboard and 10 m platform competition dives from the August 2026 European Aquatics Championships."
+keywords = ["vle", "superhuman-vision", "hyper-capacity", "diving", "fina-code", "3d-rotation", "sport"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "youtube"
+source_id = "67bSH4uVP_Y,oT9GJHPnmMw"
+source_license = "YouTube-Standard-Academic-Research"
+face_policy = "public_broadcast_exception"
+audio_removed = true
+video_resolution = "1568x1080"
+video_fps = 50
+video_duration_sec = 38.38
+clip_count = 10
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 10/10 competition diving clips match exact official World Aquatics dive codes"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
