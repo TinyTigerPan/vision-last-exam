@@ -1,0 +1,48 @@
+{
+  "task_id": "sport-soccer-var-offside-001",
+  "evaluation_setting": "airgapped (web_search=0, no network access, local Python/OpenCV/FFmpeg/frame inspection enabled)",
+  "runs": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "reward": 0,
+      "correct": 6,
+      "total": 10,
+      "accuracy": 0.6,
+      "predictions": {
+        "clip_01": "onside",
+        "clip_02": "onside",
+        "clip_03": "offside",
+        "clip_04": "onside",
+        "clip_05": "offside",
+        "clip_06": "onside",
+        "clip_07": "onside",
+        "clip_08": "onside",
+        "clip_09": "onside",
+        "clip_10": "offside"
+      },
+      "failure_attribution": "Zero schema, formatting, or timeout errors (~35 min frame-by-frame review). Missed 3 oblique-parallax-inverted offside clips (clip_01, clip_04, clip_07 all predicted onside due to raw 2D horizontal ordering and player overlap) and misclassified clip_03 (own-half halfway-line play) as offside despite listing it among highest-confidence calls."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "reward": 0,
+      "correct": 4,
+      "total": 10,
+      "accuracy": 0.4,
+      "predictions": {
+        "clip_01": "onside",
+        "clip_02": "onside",
+        "clip_03": "offside",
+        "clip_04": "onside",
+        "clip_05": "onside",
+        "clip_06": "onside",
+        "clip_07": "onside",
+        "clip_08": "onside",
+        "clip_09": "onside",
+        "clip_10": "onside"
+      },
+      "failure_attribution": "Zero schema, formatting, or timeout errors (~25 min FFmpeg kick-frame inspection). Missed 5/5 oblique-parallax-inverted offside clips (clip_01, clip_04, clip_05, clip_07, clip_10) and misclassified clip_03 (own-half rule) as offside despite calling it highest confidence."
+    }
+  ]
+}
