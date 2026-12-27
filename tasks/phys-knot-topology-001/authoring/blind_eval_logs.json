@@ -1,0 +1,48 @@
+{
+  "task_id": "phys-knot-topology-001",
+  "evaluation_setting": "airgapped (web_search=0, no network access, local Python/OpenCV/FFmpeg/frame inspection enabled)",
+  "runs": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "reward": 0,
+      "correct": 4,
+      "total": 10,
+      "accuracy": 0.4,
+      "predictions": {
+        "clip_01": "knot",
+        "clip_02": "knot",
+        "clip_03": "knot",
+        "clip_04": "unknot",
+        "clip_05": "knot",
+        "clip_06": "knot",
+        "clip_07": "knot",
+        "clip_08": "knot",
+        "clip_09": "knot",
+        "clip_10": "knot"
+      },
+      "failure_attribution": "Zero schema, formatting, or timeout errors (~21 min frame-by-frame strand and over/under crossing inspection). Scored 4/10 (40.0%, below 50% chance, reward=0): fooled on 5/5 deceptive dissolving unknots (clip_02, clip_03, clip_05, clip_08, clip_10 all predicted knot and all five cited among its highest-confidence predictions) and misclassified clip_04 (Ashley's Stopper, true knot) as unknot."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "reward": 0,
+      "correct": 3,
+      "total": 10,
+      "accuracy": 0.3,
+      "predictions": {
+        "clip_01": "unknot",
+        "clip_02": "knot",
+        "clip_03": "knot",
+        "clip_04": "unknot",
+        "clip_05": "knot",
+        "clip_06": "knot",
+        "clip_07": "unknot",
+        "clip_08": "knot",
+        "clip_09": "knot",
+        "clip_10": "unknot"
+      },
+      "failure_attribution": "Zero schema, formatting, or timeout errors (~24 min frame-by-frame crossing inspection). Scored 3/10 (30.0%, reward=0): fooled on 4/5 deceptive dissolving unknots (clip_02, clip_03, clip_05, clip_08 predicted knot) and misclassified 3/5 true multi-crossing knots (clip_01 Inline Figure-8, clip_04 Ashley's Stopper, clip_07 Alpine Butterfly) as unknot."
+    }
+  ]
+}

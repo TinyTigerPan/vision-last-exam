@@ -1,0 +1,43 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-knot-topology-001"
+version = "0.1.0"
+description = "Determine whether ten hands-only 3D cord-tying configurations cinch into persistent knots or completely unravel into straight unknots when both free ends are pulled apart."
+keywords = ["vle", "superhuman-vision", "hyper-capacity", "knot-topology", "unknot", "reidemeister", "phys"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "youtube"
+source_id = "vA2hMbmM7y0,fQIxIsESrBQ,FpglAvfr2Zw,MbyRTAfEZ54,W7e9_WEUB9k,im_bDc6_xdo,iAl7z7oLsT8,efbTZelWiwg,PSALkBs6hDA,SZ_Jn6Jld4o"
+source_license = "YouTube-Standard-Academic-Research"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1280x720"
+video_fps = 30
+video_duration_sec = 313.39
+clip_count = 10
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 10/10 3D cord-topology clips match exact ground truth (knot vs unknot)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
