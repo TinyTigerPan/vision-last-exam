@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/forensics-tape-chronology-001"
+version = "0.1.0"
+description = "Reconstruct the exact earliest-to-latest laying chronology of labeled same-color adhesive tape strips across six real flat canvases from sub-millimeter physical overlap seams and T-junction stratigraphy."
+keywords = ["vle", "superhuman-vision", "hyper-capacity", "stratigraphy", "t-junction", "chronology", "tape-overlaps", "forensics"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "youtube"
+source_id = "fYceoLi5pPQ,enQa89ARowE,f3U96BwY1pQ,dnC09xfO434,sbK5f49dfYo,dP8c6v6XX9U"
+source_license = "YouTube-Standard-Academic-Research"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 6
+image_resolution = "variable"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 6 same-color tape-stratigraphy canvases match exact earliest-to-latest laying chronology"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

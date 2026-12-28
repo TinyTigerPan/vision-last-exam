@@ -1,0 +1,14 @@
+{
+  "task_id": "forensics-tape-chronology-001",
+  "domain": "D12 Forensics & Authentication",
+  "regime": "II. Hyper-Capacity",
+  "random_guess_probability": 1.5504536004054834e-15,
+  "cases": {
+    "case_01": ["D", "A", "E", "C", "B"],
+    "case_02": ["C", "F", "A", "E", "B", "D"],
+    "case_03": ["E", "B", "F", "C", "D", "A"],
+    "case_04": ["B", "D", "A", "F", "C", "E"],
+    "case_05": ["A", "D", "B", "E", "C"],
+    "case_06": ["E", "C", "A", "B", "D"]
+  }
+}

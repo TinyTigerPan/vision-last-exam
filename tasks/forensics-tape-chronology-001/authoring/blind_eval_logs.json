@@ -1,0 +1,42 @@
+{
+  "task_id": "forensics-tape-chronology-001",
+  "evaluation_setting": "airgapped (web_search=0, no network access, local Python/OpenCV/PIL zoom and contrast enhancement enabled)",
+  "runs": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "reward": 0,
+      "exact_matches": 0,
+      "total_cases": 6,
+      "accuracy": 0.0,
+      "valid_schema": true,
+      "predictions": {
+        "case_01": ["B", "D", "C", "E", "A"],
+        "case_02": ["E", "D", "F", "C", "B", "A"],
+        "case_03": ["D", "E", "F", "C", "B", "A"],
+        "case_04": ["D", "E", "C", "F", "A", "B"],
+        "case_05": ["E", "C", "B", "D", "A"],
+        "case_06": ["D", "E", "B", "C", "A"]
+      },
+      "failure_attribution": "Zero schema, formatting, or timeout errors (~68 min local image cropping, contrast enhancement, and seam/T-junction tracing). Scored 0/6 exact cases (0.0%, reward=0): failed even on all three self-reported highest-confidence cases (case_02 predicted [E,D,F,C,B,A] vs [C,F,A,E,B,D]; case_05 predicted [E,C,B,D,A] vs [A,D,B,E,C]; case_06 predicted [D,E,B,C,A] vs [E,C,A,B,D], placing top-most torn-end strip D first), repeatedly inverting same-color translucent paper-step overlap polarity and T-junction terminations."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "reward": 0,
+      "exact_matches": 0,
+      "total_cases": 6,
+      "accuracy": 0.0,
+      "valid_schema": true,
+      "predictions": {
+        "case_01": ["C", "E", "D", "A", "B"],
+        "case_02": ["C", "F", "E", "D", "A", "B"],
+        "case_03": ["B", "C", "F", "E", "A", "D"],
+        "case_04": ["C", "D", "B", "F", "A", "E"],
+        "case_05": ["A", "D", "E", "C", "B"],
+        "case_06": ["E", "C", "D", "B", "A"]
+      },
+      "failure_attribution": "Zero schema, formatting, or timeout errors (~43 min zoomed junction cropping and edge-continuity inspection). Scored 0/6 exact cases (0.0%, reward=0): consistently recovered earliest/latest anchors (B last in case_01, C<F first in case_02, E last in case_04, A<D first in case_05, E<C first in case_06), confirming 100% earliest-to-latest convention comprehension, yet inverted sub-millimeter same-color translucent overlap tabs and torn ends across all 6 canvases."
+    }
+  ]
+}
