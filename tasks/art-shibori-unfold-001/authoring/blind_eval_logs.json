@@ -1,0 +1,50 @@
+{
+  "task_id": "art-shibori-unfold-001",
+  "evaluation_setting": "airgapped (web_search=0, no network access, local Python/OpenCV/FFmpeg/frame inspection enabled)",
+  "runs": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "reward": 0,
+      "correct": 2,
+      "total": 10,
+      "accuracy": 0.2,
+      "is_bijection": true,
+      "predictions": {
+        "clip_01": "swatch_D",
+        "clip_02": "swatch_J",
+        "clip_03": "swatch_H",
+        "clip_04": "swatch_G",
+        "clip_05": "swatch_A",
+        "clip_06": "swatch_F",
+        "clip_07": "swatch_I",
+        "clip_08": "swatch_C",
+        "clip_09": "swatch_E",
+        "clip_10": "swatch_B"
+      },
+      "failure_attribution": "Zero schema, bijection, or timeout errors (~11 min frame extraction and fold/clamp/dye boundary analysis). Scored 2/10 (20.0%, reward=0): matched only clip_08 (vertical dual-end roll -> swatch_C) and clip_09 (2-vertex isosceles dip -> swatch_E), while misassigning 8/10 clips across the square pair (clip_04->G, clip_07->I), equilateral minimal trio (clip_02->J, clip_06->F, clip_10->B), isosceles base dip (clip_01->D), horizontal spiral roll (clip_03->H), and rotating Asanoha fold (clip_05->A)."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "reward": 0,
+      "correct": 1,
+      "total": 10,
+      "accuracy": 0.1,
+      "is_bijection": true,
+      "predictions": {
+        "clip_01": "swatch_B",
+        "clip_02": "swatch_J",
+        "clip_03": "swatch_H",
+        "clip_04": "swatch_A",
+        "clip_05": "swatch_G",
+        "clip_06": "swatch_F",
+        "clip_07": "swatch_E",
+        "clip_08": "swatch_C",
+        "clip_09": "swatch_D",
+        "clip_10": "swatch_I"
+      },
+      "failure_attribution": "Zero schema, bijection, or timeout errors (~10 min frame inspection). Scored 1/10 (10.0%, exact random permutation expectation E[X]=1.0, reward=0): matched only clip_08 -> swatch_C and misassigned 9/10 clips across all minimal fold families."
+    }
+  ]
+}

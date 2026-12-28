@@ -1,0 +1,372 @@
+{
+  "task_id": "art-shibori-unfold-001",
+  "domain": "D10 Arts & Media",
+  "capability": "II. Hyper-Capacity",
+  "modality": "silent_video",
+  "face_policy": "strict_zero_face",
+  "matches": {
+    "clip_01": "swatch_G",
+    "clip_02": "swatch_D",
+    "clip_03": "swatch_I",
+    "clip_04": "swatch_B",
+    "clip_05": "swatch_J",
+    "clip_06": "swatch_A",
+    "clip_07": "swatch_F",
+    "clip_08": "swatch_C",
+    "clip_09": "swatch_E",
+    "clip_10": "swatch_H"
+  },
+  "clips": {
+    "clip_01": {
+      "swatch": "swatch_G",
+      "family": "isosceles_45_45_90",
+      "minimal_pair_group": "iso_pair",
+      "technique": "Isosceles right triangle (45-45-90) itajime — flat base edge dip",
+      "full_fold_shown": true,
+      "creator": "Handmade あちょ",
+      "channel_id": "UChmOClQqqpiql9MeW0HFJgA",
+      "source_id": "Vb2HtEFTx-0",
+      "source_url": "https://www.youtube.com/watch?v=Vb2HtEFTx-0",
+      "source_title": "【藍染】板締め絞り（二等辺三角形編）底辺染め編/Indigo-dyed Itajime Shibori, isosceles triangle",
+      "segments_sec_speed": [
+        [
+          20.0,
+          236.0,
+          18.0
+        ],
+        [
+          236.0,
+          344.0,
+          9.0
+        ]
+      ],
+      "clip_duration_sec": 24.0,
+      "video_crop": "crop=640:220:0:0 -> scale=960:330",
+      "reveal_timestamp_sec": 535.0,
+      "swatch_crop_norm": {
+        "rotate_deg_ccw": -2.2,
+        "box_xyxy": [
+          0.34,
+          0.03,
+          0.615,
+          0.96
+        ]
+      },
+      "pattern_description": "Dense 8-fold diamond star lattice with white diamond voids at undyed triangle centers."
+    },
+    "clip_02": {
+      "swatch": "swatch_D",
+      "family": "equilateral_60_60_60",
+      "minimal_pair_group": "eq_trio",
+      "technique": "Equilateral triangle (60-60-60) sekka — paintbrush indigo along all 3 flat edges",
+      "full_fold_shown": false,
+      "fold_visibility": "Overhead and rotated views of equilateral triangle face and full accordion pleat stack on tray",
+      "creator": "Handmade あちょ",
+      "channel_id": "UChmOClQqqpiql9MeW0HFJgA",
+      "source_id": "OnAmJdhJ2mM",
+      "source_url": "https://www.youtube.com/watch?v=OnAmJdhJ2mM",
+      "source_title": "【藍染】筆で雪花絞りをする。（底辺染め編）/Indigo dyeing with snowflakes using a brush",
+      "segments_sec_speed": [
+        [
+          0.0,
+          0.3,
+          0.25
+        ],
+        [
+          12.0,
+          99.0,
+          5.0
+        ]
+      ],
+      "clip_duration_sec": 18.58,
+      "video_crop": "crop=640:220:0:0 -> scale=960:330",
+      "reveal_timestamp_sec": 214.0,
+      "swatch_crop_norm": {
+        "rotate_deg_ccw": -2.5,
+        "box_xyxy": [
+          0.405,
+          0.03,
+          0.74,
+          0.97
+        ]
+      },
+      "pattern_description": "Crisp thin-line equilateral triangular wireframe lattice on white ground."
+    },
+    "clip_03": {
+      "swatch": "swatch_I",
+      "family": "spiral_roll_cylinder",
+      "minimal_pair_group": "roll_pair",
+      "technique": "Tightly rolled spiral cylinder — clamped circular faces, horizontal immersion both sides",
+      "full_fold_shown": true,
+      "creator": "Handmade あちょ",
+      "channel_id": "UChmOClQqqpiql9MeW0HFJgA",
+      "source_id": "dbhm8hopPYw",
+      "source_url": "https://www.youtube.com/watch?v=dbhm8hopPYw",
+      "source_title": "【藍染】簡単なロール絞りで染める方法（シンプル）",
+      "segments_sec_speed": [
+        [
+          12.0,
+          117.5,
+          5.5
+        ]
+      ],
+      "clip_duration_sec": 19.17,
+      "video_crop": "crop=640:220:0:0 -> scale=960:330",
+      "reveal_timestamp_sec": 220.0,
+      "swatch_crop_norm": {
+        "rotate_deg_ccw": -1.0,
+        "box_xyxy": [
+          0.32,
+          0.03,
+          0.665,
+          0.97
+        ]
+      },
+      "pattern_description": "Bold horizontal indigo bands across cloth width separated by progressively spaced white stripes."
+    },
+    "clip_04": {
+      "swatch": "swatch_B",
+      "family": "square_accordion",
+      "minimal_pair_group": "sq_pair",
+      "technique": "Square accordion itajime — clamped at 45 degrees, single vertex dipped ~2/3 depth",
+      "full_fold_shown": false,
+      "fold_visibility": "Bare white 4-corner square accordion stack on table followed by 45-degree clamped protruding corners",
+      "creator": "Handmade あちょ",
+      "channel_id": "UChmOClQqqpiql9MeW0HFJgA",
+      "source_id": "--ggH2vuHRo",
+      "source_url": "https://www.youtube.com/watch?v=--ggH2vuHRo",
+      "source_title": "【藍染】板締め絞り（正方形編）頂点染め/Indigo-dyed Itajime Shibori, square vertex dyeing",
+      "segments_sec_speed": [
+        [
+          0.0,
+          0.6,
+          0.4
+        ],
+        [
+          39.5,
+          123.5,
+          4.5
+        ]
+      ],
+      "clip_duration_sec": 20.17,
+      "video_crop": "seg0: crop=640:220:0:90; seg1: crop=640:220:0:0 -> scale=960:330",
+      "reveal_timestamp_sec": 355.0,
+      "swatch_crop_norm": {
+        "rotate_deg_ccw": 0.0,
+        "box_xyxy": [
+          0.382,
+          0.115,
+          0.578,
+          0.755
+        ]
+      },
+      "pattern_description": "Interlocking broad indigo diamond/circle regions enclosing white horizontal diamond voids."
+    },
+    "clip_05": {
+      "swatch": "swatch_J",
+      "family": "asanoha_rotating_triangle",
+      "minimal_pair_group": "asanoha_singleton",
+      "technique": "Rotating asanoha (hemp-leaf) triangle fold — clamped bars, flat base edge dip",
+      "full_fold_shown": true,
+      "creator": "Handmade あちょ",
+      "channel_id": "UChmOClQqqpiql9MeW0HFJgA",
+      "source_id": "fR2BHvDBO34",
+      "source_url": "https://www.youtube.com/watch?v=fR2BHvDBO34",
+      "source_title": "【藍染】麻の葉絞り（底辺染め編）/Indigo-dyed hemp leaf tie",
+      "segments_sec_speed": [
+        [
+          21.0,
+          152.0,
+          11.0
+        ],
+        [
+          152.0,
+          240.0,
+          8.0
+        ]
+      ],
+      "clip_duration_sec": 22.92,
+      "video_crop": "crop=640:220:0:0 -> scale=960:330",
+      "reveal_timestamp_sec": 430.0,
+      "swatch_crop_norm": {
+        "rotate_deg_ccw": -1.0,
+        "box_xyxy": [
+          0.442,
+          0.185,
+          0.648,
+          0.96
+        ]
+      },
+      "pattern_description": "Bold dark-indigo hemp-leaf (asanoha) pinwheel tessellation with crisp triangular white voids."
+    },
+    "clip_06": {
+      "swatch": "swatch_A",
+      "family": "equilateral_60_60_60",
+      "minimal_pair_group": "eq_trio",
+      "technique": "Equilateral triangle (60-60-60) sekka — all 3 vertices dipped sequentially (1 deep, 2 shallow)",
+      "full_fold_shown": false,
+      "fold_visibility": "Bare white equilateral triangle accordion stack held full-frame before clamping between equilateral boards",
+      "creator": "Handmade あちょ",
+      "channel_id": "UChmOClQqqpiql9MeW0HFJgA",
+      "source_id": "pbEkzWOYNg4",
+      "source_url": "https://www.youtube.com/watch?v=pbEkzWOYNg4",
+      "source_title": "Sekka-shibori, 3-point dyeing at the top of indigo dyeing",
+      "segments_sec_speed": [
+        [
+          286.0,
+          520.0,
+          11.0
+        ]
+      ],
+      "clip_duration_sec": 21.25,
+      "video_crop": "crop=640:220:0:0 -> scale=960:330",
+      "reveal_timestamp_sec": 795.0,
+      "swatch_crop_norm": {
+        "rotate_deg_ccw": -2.2,
+        "box_xyxy": [
+          0.325,
+          0.03,
+          0.595,
+          0.96
+        ]
+      },
+      "pattern_description": "Hexagonal lattice of isolated alternating large and small 6-petal indigo snowflakes on white ground."
+    },
+    "clip_07": {
+      "swatch": "swatch_F",
+      "family": "square_accordion",
+      "minimal_pair_group": "sq_pair",
+      "technique": "Square accordion itajime — flat base edge dip into shallow indigo",
+      "full_fold_shown": true,
+      "creator": "Handmade あちょ",
+      "channel_id": "UChmOClQqqpiql9MeW0HFJgA",
+      "source_id": "LgxiWM_Hb1Y",
+      "source_url": "https://www.youtube.com/watch?v=LgxiWM_Hb1Y",
+      "source_title": "【藍染】板締め絞り（正方形編）底辺染め/Indigo-dyed Itajime-shibori, bottom-dyed square",
+      "segments_sec_speed": [
+        [
+          20.0,
+          432.0,
+          28.0
+        ],
+        [
+          432.0,
+          502.0,
+          8.0
+        ]
+      ],
+      "clip_duration_sec": 23.5,
+      "video_crop": "crop=640:220:0:0 -> scale=960:330",
+      "reveal_timestamp_sec": 705.0,
+      "swatch_crop_norm": {
+        "rotate_deg_ccw": -1.5,
+        "box_xyxy": [
+          0.348,
+          0.065,
+          0.652,
+          0.955
+        ]
+      },
+      "pattern_description": "Two parallel vertical beaded indigo columns separated by clean white vertical bands."
+    },
+    "clip_08": {
+      "swatch": "swatch_C",
+      "family": "spiral_roll_cylinder",
+      "minimal_pair_group": "roll_pair",
+      "technique": "Tightly rolled spiral cylinder — unclamped vertical dual-end dip leaving middle band undyed",
+      "full_fold_shown": false,
+      "fold_visibility": "Rolled white cloth cylinder held straight toward camera showing concentric spiral cross-section",
+      "creator": "Handmade あちょ",
+      "channel_id": "UChmOClQqqpiql9MeW0HFJgA",
+      "source_id": "D6XWhkHt1Bo",
+      "source_url": "https://www.youtube.com/watch?v=D6XWhkHt1Bo",
+      "source_title": "【藍染】簡単なロール巻き染めで楽しむ。/[Indigo dyeing] Enjoy simple roll dyeing.",
+      "segments_sec_speed": [
+        [
+          5.0,
+          150.0,
+          7.0
+        ]
+      ],
+      "clip_duration_sec": 20.75,
+      "video_crop": "crop=640:220:0:0 -> scale=960:330",
+      "reveal_timestamp_sec": 220.0,
+      "swatch_crop_norm": {
+        "rotate_deg_ccw": -0.5,
+        "box_xyxy": [
+          0.325,
+          0.045,
+          0.635,
+          0.765
+        ]
+      },
+      "pattern_description": "Broad medium-indigo vertical stripes running full length of cloth split by a sharp central white stripe."
+    },
+    "clip_09": {
+      "swatch": "swatch_E",
+      "family": "isosceles_45_45_90",
+      "minimal_pair_group": "iso_pair",
+      "technique": "Isosceles right triangle (45-45-90) itajime — two-vertex dip (deep 90-deg corner, shallow 45-deg corner)",
+      "full_fold_shown": false,
+      "fold_visibility": "Bare white 45-45-90 isosceles right triangle accordion stack displayed on table before wooden bar clamping",
+      "creator": "Handmade あちょ",
+      "channel_id": "UChmOClQqqpiql9MeW0HFJgA",
+      "source_id": "xUCKsyE-GME",
+      "source_url": "https://www.youtube.com/watch?v=xUCKsyE-GME",
+      "source_title": "【藍染】板締め絞り（二等辺三角形編）頂点染め編/Indigo-dyed itajime tie-dyeing, isosceles triangle vertex dyeing",
+      "segments_sec_speed": [
+        [
+          13.5,
+          149.0,
+          6.5
+        ]
+      ],
+      "clip_duration_sec": 20.83,
+      "video_crop": "crop=640:220:0:0 -> scale=960:330",
+      "reveal_timestamp_sec": 244.0,
+      "swatch_crop_norm": {
+        "rotate_deg_ccw": -1.5,
+        "box_xyxy": [
+          0.355,
+          0.03,
+          0.64,
+          0.755
+        ]
+      },
+      "pattern_description": "Crisp checkerboard of isolated large 4-lobe medallions and small 4-point starlets on pure white ground."
+    },
+    "clip_10": {
+      "swatch": "swatch_H",
+      "family": "equilateral_60_60_60",
+      "minimal_pair_group": "eq_trio",
+      "technique": "Equilateral triangle (60-60-60) sekka — single vertex dip followed by opposite flat base edge dip",
+      "full_fold_shown": false,
+      "fold_visibility": "Clamped equilateral triangle rotated straight to camera showing full 60-60-60 face and accordion pleats",
+      "creator": "Handmade あちょ",
+      "channel_id": "UChmOClQqqpiql9MeW0HFJgA",
+      "source_id": "xyrHX08IjC0",
+      "source_url": "https://www.youtube.com/watch?v=xyrHX08IjC0",
+      "source_title": "【藍染】雪花絞りの頂点底辺染めを乾いた状態で染める。/ [Indigo] Dye the top and bottom of Sekka Shibori in a dry state.",
+      "segments_sec_speed": [
+        [
+          5.5,
+          85.5,
+          4.0
+        ]
+      ],
+      "clip_duration_sec": 20.0,
+      "video_crop": "crop=640:220:0:0 -> scale=960:330",
+      "reveal_timestamp_sec": 188.0,
+      "swatch_crop_norm": {
+        "rotate_deg_ccw": -1.2,
+        "box_xyxy": [
+          0.405,
+          0.03,
+          0.72,
+          0.765
+        ]
+      },
+      "pattern_description": "Solid dark-indigo circular/hexagonal medallions (vertex dip) nested within a triangular star-line lattice (opposite base edge dip)."
+    }
+  }
+}
