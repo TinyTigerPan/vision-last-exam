@@ -13,20 +13,20 @@ VALID_LABELS = frozenset({"onside", "offside"})
 
 
 class StrictJSONError(ValueError):
-    """Raised on duplicate/whitespace keys or disallowed JSON constants."""
+    pass
 
 
 def _strict_pairs_hook(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
     obj: dict[str, Any] = {}
-    seen_stripped: set[str] = set()
+    seen: set[str] = set()
     for key, val in pairs:
         if not isinstance(key, str):
-            raise StrictJSONError("Non-string JSON key")
+            raise StrictJSONError("Non-string key")
         if key != key.strip():
-            raise StrictJSONError(f"Key has leading/trailing whitespace: {key!r}")
-        if key in obj or key.strip() in seen_stripped:
-            raise StrictJSONError(f"Duplicate or colliding JSON key: {key!r}")
-        seen_stripped.add(key.strip())
+            raise StrictJSONError(f"Whitespace-padded key: {key!r}")
+        if key in obj or key.strip() in seen:
+            raise StrictJSONError(f"Duplicate/colliding key: {key!r}")
+        seen.add(key.strip())
         obj[key] = val
     return obj
 
