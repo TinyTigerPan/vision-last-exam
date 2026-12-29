@@ -1,36 +1,37 @@
 {
   "task_id": "sport-soccer-var-offside-001",
-  "evaluation_setting": "airgapped (web_search=0, outside_reads=0, local Python/OpenCV/FFmpeg/3D pinhole calibration enabled, zero hints)",
+  "evaluation_setting": "airgapped (web_search=0, outside_reads=0, local Python/OpenCV/FFmpeg enabled, zero hints)",
   "runs": [
     {
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
-      "date": "2026-12-29",
-      "tool_calls": 73,
+      "date": "2026-12-30",
+      "duration": "19m16s",
+      "tool_calls": 161,
       "web_search": 0,
       "reward": 0,
-      "correct": 15,
+      "correct": 9,
       "total": 16,
-      "accuracy": 0.9375,
+      "accuracy": 0.5625,
       "predictions": {
         "clip_01": "offside",
         "clip_02": "onside",
         "clip_03": "onside",
         "clip_04": "onside",
-        "clip_05": "offside",
+        "clip_05": "onside",
         "clip_06": "onside",
-        "clip_07": "offside",
+        "clip_07": "onside",
         "clip_08": "onside",
         "clip_09": "onside",
         "clip_10": "offside",
-        "clip_11": "offside",
-        "clip_12": "onside",
-        "clip_13": "offside",
+        "clip_11": "onside",
+        "clip_12": "offside",
+        "clip_13": "onside",
         "clip_14": "onside",
-        "clip_15": "offside",
+        "clip_15": "onside",
         "clip_16": "onside"
       },
-      "failure_attribution": "Zero schema, formatting, or timeout errors (15m38s, 73 offline exec calls with full 7-DOF 3D pinhole camera calibration). Missed clip_04 (Torino-Napoli 90+3' Lang, 2-phase post-rebound, official Serie A 3D SAOT offside): even after locating exact kick frame f=13 and measuring the extended boot at (957,260) as X=45.63m vs deepest defender (885,248) at X=45.24m (+39.6 cm offside), Astra misattributed the overlapping boot in the crowded 6-yard cluster to the defender rather than the rebound scorer and predicted onside. Repeatedly failed clip_04 across consecutive independent airgapped 16-clip xhigh trials (13/16 and 15/16, reward=0)."
+      "failure_attribution": "Zero schema, formatting, or timeout errors (19m16s, 161 offline exec calls, 190+ extracted crop/zoom frames across all 16 clips). Missed 7/16 across both classes (6 offside->onside, 1 onside->offside): clip_05 (+507px 2D x-inv across 6-yd box), clip_06 (10-player steep skew, VAR NO PENALTY), clip_07 (49 refs; 3D SAOT head/torso lean offside while feet stay onside in 12-player shadow box), clip_09 (3D SAOT IFAB Law 11 GK-out-of-goal second-last-opponent trap), clip_11 (3rd consecutive Astra xhigh miss on 3D SAOT crowded-box post rebound), clip_12 (3D SAOT elevated behind-the-ball cross miscalled offside), and clip_16 (crowded 12-player GK-parry rebound with hidden attacker behind defender #2)."
     }
   ]
 }

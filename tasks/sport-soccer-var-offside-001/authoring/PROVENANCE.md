@@ -1,24 +1,24 @@
 # Provenance: `sport-soccer-var-offside-001`
 
-16 uncut clips (8 on, 8 off; 17.27 MiB; 6 YT + 6 DM; `public_broadcast_exception`). Uniform `1920x672` (no scoreboards), `25fps` H.264 `yuv420p` (`0%` dups), `0` audio, no metadata. Balanced `6v6` Serie A (`1080p`) + `2v2` Super Lig (`720p->672p`), 9/16 post-Apr 2026, matched durations (`[1.88,1.92,2.40x4,2.60x2]`, chance `0.0015%`). 0-indexed kick frames (4x boot zoom):
+16 uncut native-1080p Serie A / Supercoppa clips (8 on, 8 off; 17.86 MiB; 14 YT + 1 DM; `public_broadcast_exception`). Uniform `1920x672` (`y=160..832`, no scoreboards), `25fps` H.264 `yuv420p` (`0%` dups), `0` audio, no metadata. 15/16 post-Apr 2026 (14 in 26/27); matched durations `[1.88,1.92,2.32,2.4x3,2.6x2]` (`37.04s`, chance `0.0015%`). 0-idx kick frames (4x zoom):
 
 | # | Y | Match | Src | s | f | Proof |
 | :- | :- | :- | :- | :- | :- | :- |
-| 01 | off | BJK-GS 26/27 5' | `xc1glyi` | 2.4 | 5 | Flag 309s; H +0.91m |
-| 02 | on | ATA-NAP 26/27 45+' | `fWtrUVVkeVQ` | 1.88 | 17 | Overturned VAR 400s |
-| 03 | on | ATA-NAP 26/27 65' | `fWtrUVVkeVQ` | 1.92 | 42 | Overturned 420s; own half |
-| 04 | off | TOR-NAP 25/26 93' | `X-zI11sEsg8` | 2.4 | 13 | SAOT 120s (rebound) |
-| 05 | off | GEN-UDI 24/25 93' | `zrI6mHZOi9Q` | 2.4 | 18 | SAOT 102s (stripes) |
-| 06 | on | BOL-INT 26/27 69' | `u1kmQ5SxtJQ` | 2.4 | 35 | SAOT ONSIDE 90.4s (ball) |
-| 07 | off | LEC-MIL 25/26 60' | `f_vXS07KihI` | 2.6 | 35 | SAOT 69s/VAR 72s (pr 08) |
-| 08 | on | LEC-MIL 25/26 66' | `f_vXS07KihI` | 2.6 | 28 | Valid SAOT 78.5s (pr 07) |
-| 09 | on | COM-LAZ 25/26 47' | `LKHpwK9TRxc` | 2.4 | 21 | Valid SAOT 31.5s |
-| 10 | off | MIL-JUV 25/26 36' | `xa753bo` | 1.92 | 31 | VAR NO GOAL 2474s; 0.97m |
-| 11 | off | BJK-SAM 26/27 36' | `xc33hyq` | 2.6 | 14 | SAOT OFSAYT 79cm (pr 12) |
-| 12 | on | BJK-SAM 26/27 73' | `xc33hyq` | 2.6 | 12 | Valid SAOT 1.32m (pr 11) |
-| 13 | off | MIL-INT 24/25 7' | `x9dfhyq` | 1.88 | 5 | VAR 698s (2-pass trap) |
-| 14 | on | KON-BJK 26/27 42' | `xbzadda` | 2.4 | 8 | Valid SAOT (no box) |
-| 15 | off | MIL-INT 24/25 33' | `x9dfhyq` | 2.4 | 27 | Offside 2252s; H 1.28m |
-| 16 | on | NAP-MIL 26/27 52' | `xc552yy` | 2.4 | 13 | Valid SAOT (decoy #19) |
+| 01 | off | LAZ-MON 26/27 | `GgzfqW03Izk` | 2.4 | 35 | SAOT ~50cm lean (shadow) |
+| 02 | on | INT-LAZ 26/27 | `eP_cHSqdVU0` | 2.6 | 52 | VAR GOAL; H ~60cm (-260px) |
+| 03 | on | ROM-INT 26/27 | `8UThxV3IHh4` | 2.4 | 40 | Overturned VAR (z~0.9m) |
+| 04 | on | MIL-FRO 26/27 | `dC6DwrxLmkA` | 2.6 | 40 | Overturned VAR (2-phase) |
+| 05 | off | MIL-JUV 25/26 | `xa753bo` | 1.92 | 31 | VAR NO GOAL; H 0.97m |
+| 06 | off | ROM-MON 26/27 | `9SHjSgaS5cQ` | 1.88 | 16 | VAR NO PENALTY (#19) |
+| 07 | off | NAP-BOL 26/27 | `7zHvRVuVsKY` | 2.4 | 25 | SAOT ~40cm head lean |
+| 08 | on | INT-COM 26/27 | `O2vD7ciyg6c` | 2.32 | 44 | Valid SAOT (behind ball) |
+| 09 | off | UDI-FIO 26/27 | `TUs4tmgXgRQ` | 2.6 | 48 | SAOT (GK-out Law 11) |
+| 10 | off | MIL-ATA 26/27 | `M0pV9e5BjTo` | 2.32 | 28 | SAOT ~28cm (6-yd box) |
+| 11 | off | TOR-NAP 25/26 | `X-zI11sEsg8` | 2.4 | 13 | SAOT 29-40cm (post reb.) |
+| 12 | on | BOL-INT 26/27 | `u1kmQ5SxtJQ` | 2.4 | 35 | SAOT ~38cm (behind ball) |
+| 13 | on | ATA-NAP 26/27 | `fWtrUVVkeVQ` | 1.88 | 17 | Overturned VAR (far box) |
+| 14 | on | LEC-INT 26/27 | `E3Wwx_HwXUk` | 2.4 | 39 | VAR GOAL (behind ball) |
+| 15 | on | ATA-NAP 26/27 | `fWtrUVVkeVQ` | 1.92 | 42 | Overturned VAR (own half) |
+| 16 | off | COM-JUV 26/27 | `LX_HpCpca-8` | 2.6 | 34 | VAR NO GOAL (GK reb.) |
 
-Proofs: `kick_frames_sheet.jpg`, `clip_{01,10,15}_homography_proof.jpg`.
+Proofs: `kick_frames_sheet.jpg`, `saot_proofs_sheet.jpg`, `clip_05_homography_proof.jpg`.
