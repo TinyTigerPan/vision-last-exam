@@ -1,27 +1,24 @@
-# Provenance & Verification Notes: `sport-soccer-var-offside-001`
+# Provenance: `sport-soccer-var-offside-001`
 
-## Sources & License
+16 uncut clips (8 on, 8 off; 17.27 MiB; 6 YT + 6 DM; `public_broadcast_exception`). Uniform `1920x672` (no scoreboards), `25fps` H.264 `yuv420p` (`0%` dups), `0` audio, stripped metadata. Balanced `6v6` Serie A (`1080p`) + `2v2` Super Lig (`720p->672p`), 9/16 post-Apr 2026, matched durations (`[1.88,1.92,2.40x4,2.60x2]`, chance `0.0015%`). 0-indexed kick frames verified via 4x boot zoom:
 
-All 10 clips are excerpted from 7 public YouTube Serie A wide-angle broadcast recordings (`source_license = "YouTube-Standard-Academic-Research"`, `face_policy = "public_broadcast_exception"`). Every clip uses the exact same uniform crop (`1920x672`, `y=160..832`) to remove broadcast scoreboards, clocks, team badges, watermarks, and tickers without artificial black mask boxes, is re-encoded to uniform `50 fps` H.264 `yuv420p` with `0` audio streams (`-an`), and has all metadata stripped (`-map_metadata -1 -fflags +bitexact`).
+| # | Y | Match | Src | s | f | Proof |
+| :- | :- | :- | :- | :- | :- | :- |
+| 01 | off | BJK-GS 26/27 5' | `xc1glyi` | 2.4 | 5 | Flag 309s; H +0.91m |
+| 02 | on | ATA-NAP 26/27 45+' | `fWtrUVVkeVQ` | 1.88 | 17 | Overturned VAR 400s |
+| 03 | on | ATA-NAP 26/27 65' | `fWtrUVVkeVQ` | 1.92 | 42 | Overturned 420s; own half |
+| 04 | off | TOR-NAP 25/26 93' | `X-zI11sEsg8` | 2.4 | 13 | SAOT 120s (rebound) |
+| 05 | off | GEN-UDI 24/25 93' | `zrI6mHZOi9Q` | 2.4 | 18 | SAOT 102s (stripes) |
+| 06 | on | BOL-INT 26/27 69' | `u1kmQ5SxtJQ` | 2.4 | 35 | SAOT ONSIDE 90.4s (ball) |
+| 07 | off | LEC-MIL 25/26 60' | `f_vXS07KihI` | 2.6 | 35 | SAOT 69s/VAR 72s (pr 08) |
+| 08 | on | LEC-MIL 25/26 66' | `f_vXS07KihI` | 2.6 | 28 | Valid SAOT 78.5s (pr 07) |
+| 09 | on | COM-LAZ 25/26 47' | `LKHpwK9TRxc` | 2.4 | 21 | Valid SAOT 31.5s |
+| 10 | off | MIL-JUV 25/26 36' | `xa753bo` | 1.92 | 31 | VAR NO GOAL 2474s; 0.97m |
+| 11 | off | BJK-SAM 26/27 36' | `xc33hyq` | 2.6 | 14 | SAOT OFSAYT 79cm (pr 12) |
+| 12 | on | BJK-SAM 26/27 73' | `xc33hyq` | 2.6 | 12 | Valid SAOT 1.32m (pr 11) |
+| 13 | off | MIL-INT 24/25 7' | `x9dfhyq` | 1.88 | 5 | VAR 698s (2-pass trap) |
+| 14 | on | KON-BJK 26/27 42' | `xbzadda` | 2.4 | 8 | Valid SAOT (no box) |
+| 15 | off | MIL-INT 24/25 33' | `x9dfhyq` | 2.4 | 27 | Offside 2252s; H 1.28m |
+| 16 | on | NAP-MIL 26/27 52' | `xc552yy` | 2.4 | 13 | Valid SAOT (decoy #19) |
 
-| Clip | Label | Match & Incident | Source Video | Clean Window (Dur) | Kick Frame (Rel) | Objective VAR / SAOT Reveal (Source) |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `clip_01.mp4` | `offside` | Udinese vs Napoli (2025/26 R15, 51' Davis) | `https://www.youtube.com/watch?v=feFdF9bP5p4` | `16.65–18.55s` (`1.88s`) | `0.55s` (`f=28`) | `39.0–42.0s` SAOT 3D graphic (6-pt FIFA homography: Davis `10.85 m` vs Napoli CB `10.88–11.15 m`, foreground #31 `11.89 m`) |
-| `clip_02.mp4` | `onside` | Atalanta vs Napoli (2026/27 R16, Dec 20 2026, 45+1' McTominay) | `https://www.youtube.com/watch?v=fWtrUVVkeVQ` | `390.80–392.65s` (`1.86s`) | `0.65s` (`f=32`) | `400.0–404.0s` on-field offside flag overturned to `onside` by VAR/SAOT |
-| `clip_03.mp4` | `onside` | Atalanta vs Napoli (2026/27 R16, Dec 20 2026, 65' Krstovic) | `https://www.youtube.com/watch?v=fWtrUVVkeVQ` | `407.65–409.55s` (`1.90s`) | `1.77s` (`f=88`) | `420.0–424.0s` on-field offside flag overturned to `onside` by VAR/SAOT (attacker in own half on halfway line) |
-| `clip_04.mp4` | `offside` | Torino vs Napoli (2025/26 R7, 90+3' Lang) | `https://www.youtube.com/watch?v=X-zI11sEsg8` | `102.80–105.20s` (`2.40s`) | `0.56s` (`f=28`) | `119.5–120.5s` SAOT 3D graphic (#70 offside on 6-yard line at #21's shot despite 180 px 2D x-inversion) |
-| `clip_05.mp4` | `offside` | Genoa vs Udinese (2024/25 R31, 90+3' Bravo) | `https://www.youtube.com/watch?v=zrI6mHZOi9Q` | `89.30–91.70s` (`2.40s`) | `0.78s` (`f=39`) | `102.0s` SAOT 3D graphic (attacker offside vs Genoa #55 along mowed grass stripe; foreground #3 projects behind #55) |
-| `clip_06.mp4` | `onside` | AC Milan vs Como (2026/27 R16, Dec 20 2026, Nico Paz) | `https://www.youtube.com/watch?v=fWtrUVVkeVQ` | `232.10–234.50s` (`2.40s`) | `1.20s` (`f=60`) | `235.5–239.0s` valid goal confirmed by mandatory Serie A SAOT check |
-| `clip_07.mp4` | `offside` | Lecce vs AC Milan (2025/26 R2, 60' Gimenez) | `https://www.youtube.com/watch?v=f_vXS07KihI` | `55.60–58.20s` (`2.60s`) | `1.40s` (`f=70`) | `69.0s` SAOT 3D graphic & `72.0s` VAR offside signal (2D x-inverted along oblique 18-yard line) |
-| `clip_08.mp4` | `onside` | Lecce vs AC Milan (2025/26 R2, 66' Loftus-Cheek) | `https://www.youtube.com/watch?v=f_vXS07KihI` | `75.00–77.60s` (`2.60s`) | `1.18s` (`f=59`) | `78.5–84.0s` valid goal confirmed by mandatory Serie A SAOT check (same match/camera as `clip_07`) |
-| `clip_09.mp4` | `onside` | Como vs Lazio (2025/26 R1, 47' Douvikas) | `https://www.youtube.com/watch?v=LKHpwK9TRxc` | `26.40–28.80s` (`2.40s`) | `0.80s` (`f=40`) | `31.5–36.0s` valid goal confirmed by mandatory Serie A SAOT check along mowed grass stripes |
-| `clip_10.mp4` | `offside` | Inter vs Udinese (2025/26 R2, 56' Dimarco/Thuram) | `https://www.youtube.com/watch?v=_qkp-Gbahm4` | `115.80–117.65s` (`1.86s`) | `0.75s` (`f=38`) | `129.0–133.2s` SAOT 3D graphic (Thuram offside along oblique 18-yard line despite 30 px 2D x-inversion) |
-
-## Anti-Shortcut Balance & Visual Proof
-
-- Every clip is trimmed strictly before ball-in-net outcomes, goal celebrations, defender offside appeals, assistant flags, replay cuts, or VAR graphics.
-- Pair-matched duration distributions: `onside` mean `2.232 s` (`[1.86, 1.90, 2.40, 2.40, 2.60]`) vs. `offside` mean `2.228 s` (`[1.86, 1.88, 2.40, 2.40, 2.60]`).
-- Both source channels (`@seriea` and `Football House`) appear in both classes, and `Lecce vs AC Milan` (`f_vXS07KihI`) appears once as `offside` (`clip_07`) and once as `onside` (`clip_08`).
-- Three clips (`clip_02, 03, 06`) are from December 20, 2026 regular-season fixtures, eliminating pretraining memorization risk.
-- Label order is shuffled non-periodically (`['offside', 'onside', 'onside', 'offside', 'offside', 'onside', 'offside', 'onside', 'onside', 'offside']`); random-guess pass chance is `(1/2)^10 = 0.098%`.
-- Reviewer contact sheets: `authoring/kick_frames_sheet.jpg` (exact kick-contact frames for all 10 clips) and `authoring/clip_01_homography_proof.jpg` (6-point FIFA pitch homography calibration proof for `clip_01`).
+Proofs: `kick_frames_sheet.jpg`, `clip_{01,10,15}_homography_proof.jpg`.

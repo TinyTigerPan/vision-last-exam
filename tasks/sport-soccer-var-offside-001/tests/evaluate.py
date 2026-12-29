@@ -6,7 +6,6 @@ from __future__ import annotations
 import argparse
 import json
 import os
-import sys
 from pathlib import Path
 from typing import Any
 
@@ -14,7 +13,7 @@ VALID_LABELS = frozenset({"onside", "offside"})
 
 
 class StrictJSONError(ValueError):
-    """Raised on duplicate, whitespace-padded, or colliding keys, or invalid constants."""
+    """Raised on duplicate/whitespace keys or disallowed JSON constants."""
 
 
 def _strict_pairs_hook(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
@@ -40,11 +39,7 @@ def load_strict_json(path: Path) -> Any:
     raw = path.read_bytes().decode("utf-8")
     if not raw.strip():
         raise StrictJSONError("Empty JSON file")
-    return json.loads(
-        raw,
-        object_pairs_hook=_strict_pairs_hook,
-        parse_constant=_reject_constant,
-    )
+    return json.loads(raw, object_pairs_hook=_strict_pairs_hook, parse_constant=_reject_constant)
 
 
 def grade(pred_path: Path, gt_path: Path) -> tuple[int, dict[str, Any]]:
@@ -57,7 +52,6 @@ def grade(pred_path: Path, gt_path: Path) -> tuple[int, dict[str, Any]]:
         "error": None,
         "per_clip": {},
     }
-
     try:
         gt_data = json.loads(gt_path.read_text(encoding="utf-8"))
         expected: dict[str, str] = gt_data["decisions"]
@@ -80,11 +74,8 @@ def grade(pred_path: Path, gt_path: Path) -> tuple[int, dict[str, Any]]:
     if not isinstance(submitted, dict):
         report["error"] = "Top-level JSON value must be an object"
         return 0, report
-
     if set(submitted.keys()) != {"decisions"}:
-        report["error"] = (
-            f"Top-level keys must be exactly {{'decisions'}}, got {sorted(submitted.keys())}"
-        )
+        report["error"] = f"Top-level keys must be exactly {{'decisions'}}, got {sorted(submitted.keys())}"
         return 0, report
 
     decisions = submitted["decisions"]
@@ -94,26 +85,19 @@ def grade(pred_path: Path, gt_path: Path) -> tuple[int, dict[str, Any]]:
 
     sub_keys = set(decisions.keys())
     if sub_keys != expected_keys:
-        missing = sorted(expected_keys - sub_keys)
-        extra = sorted(sub_keys - expected_keys)
-        report["error"] = f"Key mismatch: missing={missing}, extra={extra}"
+        report["error"] = f"Key mismatch: missing={sorted(expected_keys - sub_keys)}, extra={sorted(sub_keys - expected_keys)}"
         return 0, report
 
     correct = 0
     for key in sorted(expected_keys):
         val = decisions[key]
         if not isinstance(val, str) or val not in VALID_LABELS:
-            report["error"] = (
-                f"Invalid label for {key!r}: expected exact 'onside' or 'offside', got {val!r}"
-            )
+            report["error"] = f"Invalid label for {key!r}: expected 'onside' or 'offside', got {val!r}"
             return 0, report
         is_match = val == expected[key]
         if is_match:
             correct += 1
-        report["per_clip"][key] = {
-            "predicted": val,
-            "match": is_match,
-        }
+        report["per_clip"][key] = {"predicted": val, "match": is_match}
 
     reward = 1 if correct == len(expected_keys) else 0
     report["correct"] = correct
@@ -135,13 +119,10 @@ def main() -> int:
     args = parser.parse_args()
 
     reward, report = grade(args.pred, args.gt)
-
     args.reward.parent.mkdir(parents=True, exist_ok=True)
     args.reward.write_text(f"{reward}\n", encoding="utf-8")
-
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
-
     print(json.dumps(report, indent=2))
     return 0
 

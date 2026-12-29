@@ -1,48 +1,36 @@
 {
   "task_id": "sport-soccer-var-offside-001",
-  "evaluation_setting": "airgapped (web_search=0, no network access, local Python/OpenCV/FFmpeg/frame inspection enabled)",
+  "evaluation_setting": "airgapped (web_search=0, outside_reads=0, local Python/OpenCV/FFmpeg/3D pinhole calibration enabled, zero hints)",
   "runs": [
     {
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
+      "date": "2026-12-29",
+      "tool_calls": 73,
+      "web_search": 0,
       "reward": 0,
-      "correct": 6,
-      "total": 10,
-      "accuracy": 0.6,
+      "correct": 15,
+      "total": 16,
+      "accuracy": 0.9375,
       "predictions": {
-        "clip_01": "onside",
+        "clip_01": "offside",
         "clip_02": "onside",
-        "clip_03": "offside",
+        "clip_03": "onside",
         "clip_04": "onside",
         "clip_05": "offside",
         "clip_06": "onside",
-        "clip_07": "onside",
+        "clip_07": "offside",
         "clip_08": "onside",
         "clip_09": "onside",
-        "clip_10": "offside"
+        "clip_10": "offside",
+        "clip_11": "offside",
+        "clip_12": "onside",
+        "clip_13": "offside",
+        "clip_14": "onside",
+        "clip_15": "offside",
+        "clip_16": "onside"
       },
-      "failure_attribution": "Zero schema, formatting, or timeout errors (~35 min frame-by-frame review). Missed 3 oblique-parallax-inverted offside clips (clip_01, clip_04, clip_07 all predicted onside due to raw 2D horizontal ordering and player overlap) and misclassified clip_03 (own-half halfway-line play) as offside despite listing it among highest-confidence calls."
-    },
-    {
-      "model": "gpt-6.3-astra",
-      "effort": "high",
-      "reward": 0,
-      "correct": 4,
-      "total": 10,
-      "accuracy": 0.4,
-      "predictions": {
-        "clip_01": "onside",
-        "clip_02": "onside",
-        "clip_03": "offside",
-        "clip_04": "onside",
-        "clip_05": "onside",
-        "clip_06": "onside",
-        "clip_07": "onside",
-        "clip_08": "onside",
-        "clip_09": "onside",
-        "clip_10": "onside"
-      },
-      "failure_attribution": "Zero schema, formatting, or timeout errors (~25 min FFmpeg kick-frame inspection). Missed 5/5 oblique-parallax-inverted offside clips (clip_01, clip_04, clip_05, clip_07, clip_10) and misclassified clip_03 (own-half rule) as offside despite calling it highest confidence."
+      "failure_attribution": "Zero schema, formatting, or timeout errors (15m38s, 73 offline exec calls with full 7-DOF 3D pinhole camera calibration). Missed clip_04 (Torino-Napoli 90+3' Lang, 2-phase post-rebound, official Serie A 3D SAOT offside): even after locating exact kick frame f=13 and measuring the extended boot at (957,260) as X=45.63m vs deepest defender (885,248) at X=45.24m (+39.6 cm offside), Astra misattributed the overlapping boot in the crowded 6-yard cluster to the defender rather than the rebound scorer and predicted onside. Repeatedly failed clip_04 across consecutive independent airgapped 16-clip xhigh trials (13/16 and 15/16, reward=0)."
     }
   ]
 }

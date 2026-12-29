@@ -7,7 +7,7 @@ artifacts = [
 [task]
 name = "vle/sport-soccer-var-offside-001"
 version = "0.1.0"
-description = "Adjudicate ten tight-call Serie A VAR/SAOT offside sequences from uncut 50 fps wide-angle broadcast clips cropped of scoreboards and truncated strictly before outcomes or VAR graphics."
+description = "Adjudicate sixteen tight-call Serie A and Super Lig VAR/SAOT offside sequences from uncut 25 fps wide-angle broadcast clips cropped of scoreboards and truncated strictly before outcomes or VAR graphics."
 keywords = ["vle", "superhuman-vision", "projective-geometry", "homography", "soccer", "offside", "var", "sport"]
 
 [metadata]
@@ -15,16 +15,16 @@ benchmark = "Vision's Last Exam (VLE)"
 domain = "D07 Competitive Sports"
 capability = "III. Super-Decoding"
 modality = "silent_video"
-source_platform = "youtube"
-source_id = "feFdF9bP5p4,fWtrUVVkeVQ,X-zI11sEsg8,zrI6mHZOi9Q,f_vXS07KihI,LKHpwK9TRxc,_qkp-Gbahm4"
-source_license = "YouTube-Standard-Academic-Research"
+source_platform = "youtube,dailymotion"
+source_id = "xc1glyi,fWtrUVVkeVQ,X-zI11sEsg8,zrI6mHZOi9Q,u1kmQ5SxtJQ,f_vXS07KihI,LKHpwK9TRxc,xa753bo,xc33hyq,x9dfhyq,xbzadda,xc552yy"
+source_license = "YouTube-and-Dailymotion-Standard-Academic-Research"
 face_policy = "public_broadcast_exception"
 audio_removed = true
 video_resolution = "1920x672"
-video_fps = 50
-video_duration_sec = 22.3
-clip_count = 10
-reward_rule = "binary pass/fail {0, 1}: 1 iff all 10/10 Serie A VAR/SAOT offside verdicts match exact ground truth (onside vs offside)"
+video_fps = 25
+video_duration_sec = 37.2
+clip_count = 16
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 16/16 VAR/SAOT offside verdicts match exact ground truth (onside vs offside)"
 
 [agent]
 timeout_sec = 7200
