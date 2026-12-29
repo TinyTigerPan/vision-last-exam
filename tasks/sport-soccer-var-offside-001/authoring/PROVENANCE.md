@@ -1,6 +1,6 @@
 # Provenance: `sport-soccer-var-offside-001`
 
-16 uncut clips (8 on, 8 off; 17.27 MiB; 6 YT + 6 DM; `public_broadcast_exception`). Uniform `1920x672` (no scoreboards), `25fps` H.264 `yuv420p` (`0%` dups), `0` audio, stripped metadata. Balanced `6v6` Serie A (`1080p`) + `2v2` Super Lig (`720p->672p`), 9/16 post-Apr 2026, matched durations (`[1.88,1.92,2.40x4,2.60x2]`, chance `0.0015%`). 0-indexed kick frames verified via 4x boot zoom:
+16 uncut clips (8 on, 8 off; 17.27 MiB; 6 YT + 6 DM; `public_broadcast_exception`). Uniform `1920x672` (no scoreboards), `25fps` H.264 `yuv420p` (`0%` dups), `0` audio, no metadata. Balanced `6v6` Serie A (`1080p`) + `2v2` Super Lig (`720p->672p`), 9/16 post-Apr 2026, matched durations (`[1.88,1.92,2.40x4,2.60x2]`, chance `0.0015%`). 0-indexed kick frames (4x boot zoom):
 
 | # | Y | Match | Src | s | f | Proof |
 | :- | :- | :- | :- | :- | :- | :- |
