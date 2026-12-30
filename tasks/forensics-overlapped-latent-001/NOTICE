@@ -1,0 +1,16 @@
+Third-Party Dataset Attribution
+===============================
+
+This task derives its 22 grayscale fingerprint images (12 optical live-scan plain
+reference impressions and 10 physically overlapped black-powder latent lifts at
+500 ppi) from the Tsinghua Latent Overlapped Fingerprint Database (TLOFD):
+
+- Dataset: Tsinghua Latent Overlapped Fingerprint Database (TLOFD)
+- Authors: Jianjiang Feng, Yuan Shi, and Jie Zhou (Intelligent Vision Group,
+  Department of Automation, Tsinghua University)
+- Publication: J. Feng, Y. Shi, and J. Zhou, "Robust and Efficient Algorithms for
+  Separating Latent Overlapped Fingerprints," IEEE Transactions on Information
+  Forensics and Security (TIFS), vol. 7, no. 5, pp. 1498-1510, Oct. 2012.
+- URL: https://ivg.au.tsinghua.edu.cn/dataset/TLOFD.php
+- License / Terms: Publicly released by Tsinghua IVG free of charge for
+  non-commercial academic research and educational use.

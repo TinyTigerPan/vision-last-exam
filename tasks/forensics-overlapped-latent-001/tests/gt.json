@@ -1,0 +1,386 @@
+{
+  "task_id": "forensics-overlapped-latent-001",
+  "matches": {
+    "case_01": [
+      "ref_07",
+      "ref_11"
+    ],
+    "case_02": [
+      "ref_05",
+      "ref_08"
+    ],
+    "case_03": [
+      "ref_05",
+      "ref_09"
+    ],
+    "case_04": [
+      "ref_02",
+      "ref_02"
+    ],
+    "case_05": [
+      "ref_01",
+      "ref_06"
+    ],
+    "case_06": [
+      "ref_05",
+      "ref_10"
+    ],
+    "case_07": [
+      "ref_01",
+      "ref_11"
+    ],
+    "case_08": [
+      "ref_05",
+      "ref_05"
+    ],
+    "case_09": [
+      "ref_01",
+      "ref_02"
+    ],
+    "case_10": [
+      "ref_04",
+      "ref_10"
+    ]
+  },
+  "valid_references": [
+    "ref_01",
+    "ref_02",
+    "ref_03",
+    "ref_04",
+    "ref_05",
+    "ref_06",
+    "ref_07",
+    "ref_08",
+    "ref_09",
+    "ref_10",
+    "ref_11",
+    "ref_12"
+  ],
+  "allow_same_finger_pair": true,
+  "reference_mapping": {
+    "ref_01": "06",
+    "ref_02": "00",
+    "ref_03": "02",
+    "ref_04": "10",
+    "ref_05": "11",
+    "ref_06": "01",
+    "ref_07": "07",
+    "ref_08": "16",
+    "ref_09": "12",
+    "ref_10": "15",
+    "ref_11": "05",
+    "ref_12": "17"
+  },
+  "cases": {
+    "case_01": {
+      "answer": [
+        "ref_07",
+        "ref_11"
+      ],
+      "is_same_finger": false,
+      "tlofd_file": "overlap/05+07_3.bmp",
+      "tlofd_components": [
+        "05",
+        "07"
+      ],
+      "mapped_components_in_mask_order": [
+        "ref_11",
+        "ref_07"
+      ],
+      "rotation_applied_deg": 0,
+      "overlap_iou": 0.4004,
+      "aligned_pose_c1": {
+        "ref": "ref_11",
+        "angle_deg": 281.0,
+        "corr_score": 2128.4
+      },
+      "aligned_pose_c2": {
+        "ref": "ref_07",
+        "angle_deg": 1.5,
+        "corr_score": 1678.8
+      },
+      "source_url": "https://ivg.au.tsinghua.edu.cn/dataset/TLOFD.php",
+      "creator": "Jianjiang Feng, Yuan Shi, Jie Zhou (Tsinghua IVG, IEEE TIFS 2012)",
+      "proof_file": "case_01_reveal.jpg"
+    },
+    "case_02": {
+      "answer": [
+        "ref_05",
+        "ref_08"
+      ],
+      "is_same_finger": false,
+      "tlofd_file": "overlap/16+11_2.bmp",
+      "tlofd_components": [
+        "16",
+        "11"
+      ],
+      "mapped_components_in_mask_order": [
+        "ref_08",
+        "ref_05"
+      ],
+      "rotation_applied_deg": 180,
+      "overlap_iou": 0.3279,
+      "aligned_pose_c1": {
+        "ref": "ref_08",
+        "angle_deg": 180.0,
+        "corr_score": 2354.8
+      },
+      "aligned_pose_c2": {
+        "ref": "ref_05",
+        "angle_deg": 193.0,
+        "corr_score": 2683.6
+      },
+      "source_url": "https://ivg.au.tsinghua.edu.cn/dataset/TLOFD.php",
+      "creator": "Jianjiang Feng, Yuan Shi, Jie Zhou (Tsinghua IVG, IEEE TIFS 2012)",
+      "proof_file": "case_02_reveal.jpg"
+    },
+    "case_03": {
+      "answer": [
+        "ref_05",
+        "ref_09"
+      ],
+      "is_same_finger": false,
+      "tlofd_file": "overlap/11+12_1.bmp",
+      "tlofd_components": [
+        "11",
+        "12"
+      ],
+      "mapped_components_in_mask_order": [
+        "ref_05",
+        "ref_09"
+      ],
+      "rotation_applied_deg": 0,
+      "overlap_iou": 0.2397,
+      "aligned_pose_c1": {
+        "ref": "ref_05",
+        "angle_deg": 346.0,
+        "corr_score": 2675.1
+      },
+      "aligned_pose_c2": {
+        "ref": "ref_09",
+        "angle_deg": 9.0,
+        "corr_score": 2724.7
+      },
+      "source_url": "https://ivg.au.tsinghua.edu.cn/dataset/TLOFD.php",
+      "creator": "Jianjiang Feng, Yuan Shi, Jie Zhou (Tsinghua IVG, IEEE TIFS 2012)",
+      "proof_file": "case_03_reveal.jpg"
+    },
+    "case_04": {
+      "answer": [
+        "ref_02",
+        "ref_02"
+      ],
+      "is_same_finger": true,
+      "tlofd_file": "overlap/00+00_3.bmp",
+      "tlofd_components": [
+        "00",
+        "00"
+      ],
+      "mapped_components_in_mask_order": [
+        "ref_02",
+        "ref_02"
+      ],
+      "rotation_applied_deg": 180,
+      "overlap_iou": 0.3405,
+      "aligned_pose_c1": {
+        "ref": "ref_02",
+        "angle_deg": 239.0,
+        "corr_score": 3855.5
+      },
+      "aligned_pose_c2": {
+        "ref": "ref_02",
+        "angle_deg": 226.5,
+        "corr_score": 2658.4
+      },
+      "source_url": "https://ivg.au.tsinghua.edu.cn/dataset/TLOFD.php",
+      "creator": "Jianjiang Feng, Yuan Shi, Jie Zhou (Tsinghua IVG, IEEE TIFS 2012)",
+      "proof_file": "case_04_reveal.jpg"
+    },
+    "case_05": {
+      "answer": [
+        "ref_01",
+        "ref_06"
+      ],
+      "is_same_finger": false,
+      "tlofd_file": "overlap/06+01_2.bmp",
+      "tlofd_components": [
+        "06",
+        "01"
+      ],
+      "mapped_components_in_mask_order": [
+        "ref_01",
+        "ref_06"
+      ],
+      "rotation_applied_deg": 0,
+      "overlap_iou": 0.3345,
+      "aligned_pose_c1": {
+        "ref": "ref_01",
+        "angle_deg": 352.5,
+        "corr_score": 1730.2
+      },
+      "aligned_pose_c2": {
+        "ref": "ref_06",
+        "angle_deg": 23.5,
+        "corr_score": 1475.3
+      },
+      "source_url": "https://ivg.au.tsinghua.edu.cn/dataset/TLOFD.php",
+      "creator": "Jianjiang Feng, Yuan Shi, Jie Zhou (Tsinghua IVG, IEEE TIFS 2012)",
+      "proof_file": "case_05_reveal.jpg"
+    },
+    "case_06": {
+      "answer": [
+        "ref_05",
+        "ref_10"
+      ],
+      "is_same_finger": false,
+      "tlofd_file": "overlap/15+11_3.bmp",
+      "tlofd_components": [
+        "15",
+        "11"
+      ],
+      "mapped_components_in_mask_order": [
+        "ref_10",
+        "ref_05"
+      ],
+      "rotation_applied_deg": 180,
+      "overlap_iou": 0.254,
+      "aligned_pose_c1": {
+        "ref": "ref_10",
+        "angle_deg": 141.0,
+        "corr_score": 4572.0
+      },
+      "aligned_pose_c2": {
+        "ref": "ref_05",
+        "angle_deg": 198.0,
+        "corr_score": 2583.2
+      },
+      "source_url": "https://ivg.au.tsinghua.edu.cn/dataset/TLOFD.php",
+      "creator": "Jianjiang Feng, Yuan Shi, Jie Zhou (Tsinghua IVG, IEEE TIFS 2012)",
+      "proof_file": "case_06_reveal.jpg"
+    },
+    "case_07": {
+      "answer": [
+        "ref_01",
+        "ref_11"
+      ],
+      "is_same_finger": false,
+      "tlofd_file": "overlap/05+06_3.bmp",
+      "tlofd_components": [
+        "05",
+        "06"
+      ],
+      "mapped_components_in_mask_order": [
+        "ref_11",
+        "ref_01"
+      ],
+      "rotation_applied_deg": 0,
+      "overlap_iou": 0.2516,
+      "aligned_pose_c1": {
+        "ref": "ref_11",
+        "angle_deg": 235.5,
+        "corr_score": 2980.0
+      },
+      "aligned_pose_c2": {
+        "ref": "ref_01",
+        "angle_deg": 357.0,
+        "corr_score": 2451.9
+      },
+      "source_url": "https://ivg.au.tsinghua.edu.cn/dataset/TLOFD.php",
+      "creator": "Jianjiang Feng, Yuan Shi, Jie Zhou (Tsinghua IVG, IEEE TIFS 2012)",
+      "proof_file": "case_07_reveal.jpg"
+    },
+    "case_08": {
+      "answer": [
+        "ref_05",
+        "ref_05"
+      ],
+      "is_same_finger": true,
+      "tlofd_file": "overlap/11+11_1.bmp",
+      "tlofd_components": [
+        "11",
+        "11"
+      ],
+      "mapped_components_in_mask_order": [
+        "ref_05",
+        "ref_05"
+      ],
+      "rotation_applied_deg": 0,
+      "overlap_iou": 0.2231,
+      "aligned_pose_c1": {
+        "ref": "ref_05",
+        "angle_deg": 31.0,
+        "corr_score": 3300.9
+      },
+      "aligned_pose_c2": {
+        "ref": "ref_05",
+        "angle_deg": 308.5,
+        "corr_score": 3585.7
+      },
+      "source_url": "https://ivg.au.tsinghua.edu.cn/dataset/TLOFD.php",
+      "creator": "Jianjiang Feng, Yuan Shi, Jie Zhou (Tsinghua IVG, IEEE TIFS 2012)",
+      "proof_file": "case_08_reveal.jpg"
+    },
+    "case_09": {
+      "answer": [
+        "ref_01",
+        "ref_02"
+      ],
+      "is_same_finger": false,
+      "tlofd_file": "overlap/06+00_3.bmp",
+      "tlofd_components": [
+        "06",
+        "00"
+      ],
+      "mapped_components_in_mask_order": [
+        "ref_01",
+        "ref_02"
+      ],
+      "rotation_applied_deg": 180,
+      "overlap_iou": 0.2647,
+      "aligned_pose_c1": {
+        "ref": "ref_01",
+        "angle_deg": 155.5,
+        "corr_score": 1988.7
+      },
+      "aligned_pose_c2": {
+        "ref": "ref_02",
+        "angle_deg": 245.0,
+        "corr_score": 4398.6
+      },
+      "source_url": "https://ivg.au.tsinghua.edu.cn/dataset/TLOFD.php",
+      "creator": "Jianjiang Feng, Yuan Shi, Jie Zhou (Tsinghua IVG, IEEE TIFS 2012)",
+      "proof_file": "case_09_reveal.jpg"
+    },
+    "case_10": {
+      "answer": [
+        "ref_04",
+        "ref_10"
+      ],
+      "is_same_finger": false,
+      "tlofd_file": "overlap/15+10_2.bmp",
+      "tlofd_components": [
+        "15",
+        "10"
+      ],
+      "mapped_components_in_mask_order": [
+        "ref_10",
+        "ref_04"
+      ],
+      "rotation_applied_deg": 180,
+      "overlap_iou": 0.2103,
+      "aligned_pose_c1": {
+        "ref": "ref_10",
+        "angle_deg": 154.0,
+        "corr_score": 2526.2
+      },
+      "aligned_pose_c2": {
+        "ref": "ref_04",
+        "angle_deg": 256.0,
+        "corr_score": 4632.2
+      },
+      "source_url": "https://ivg.au.tsinghua.edu.cn/dataset/TLOFD.php",
+      "creator": "Jianjiang Feng, Yuan Shi, Jie Zhou (Tsinghua IVG, IEEE TIFS 2012)",
+      "proof_file": "case_10_reveal.jpg"
+    }
+  }
+}

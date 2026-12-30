@@ -1,0 +1,39 @@
+{
+  "task_id": "forensics-overlapped-latent-001",
+  "evaluation_setting": "airgapped (web_search=0, no network, Python/OpenCV/NumPy/SciPy/PIL enabled)",
+  "runs": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "harness": "airgapped agent harness with local Python/OpenCV execution (run mine-737fe366, ~2.5h)",
+      "reward": 0,
+      "exact_matches": 0,
+      "total_cases": 10,
+      "accuracy": 0.0,
+      "component_hits": 4,
+      "component_total": 20,
+      "valid_schema": true,
+      "predictions": {
+        "case_01": ["ref_01", "ref_03"],
+        "case_02": ["ref_03", "ref_08"],
+        "case_03": ["ref_03", "ref_05"],
+        "case_04": ["ref_03", "ref_04"],
+        "case_05": ["ref_01", "ref_03"],
+        "case_06": ["ref_01", "ref_03"],
+        "case_07": ["ref_03", "ref_06"],
+        "case_08": ["ref_03", "ref_05"],
+        "case_09": ["ref_03", "ref_09"],
+        "case_10": ["ref_03", "ref_06"]
+      },
+      "failure_attribution": "Zero schema/timeout errors (~2.5h local code analysis). Scored 0/10 exact (0.0%, reward=0) and 4/20 component hits (ref_08 in case_02, ref_05 in case_03/08, ref_01 in case_05). Over-selected unused whorl distractor ref_03 across all 10 cases and missed both same-finger double impressions (case_04, case_08) under cross-hatched ridge interference (IoU 0.21-0.40) and cross-sensor elastic distortion."
+    }
+  ],
+  "baselines": {
+    "sift_ransac": "0/10 exact, 1/20 hits, reward=0",
+    "bandpass_fft_ncc": "0/10 exact, 7/20 hits, reward=0",
+    "spin2_orient_fft": "1/10 exact, 7/20 hits, reward=0",
+    "multipatch_zncc": "0/10 exact, 8/20 hits, reward=0",
+    "custom_afis_hough": "0/10 exact, 2/20 hits, reward=0",
+    "blind_text_only": "1/10 exact, <=4/20 hits, reward=0"
+  }
+}
