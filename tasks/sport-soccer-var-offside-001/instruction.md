@@ -1,4 +1,4 @@
-You are given sixteen silent wide-angle broadcast soccer clips (`/workspace/clip_01.mp4` through `/workspace/clip_16.mp4`, each `1920×672`, `25 fps`, `0` audio streams).
+You are given fourteen silent wide-angle broadcast soccer clips (`/workspace/clip_01.mp4` through `/workspace/clip_14.mp4`, each `1920×672`, `25 fps`, `0` audio streams).
 
 Each clip shows a single continuous, uncut live attacking sequence ending shortly after a decisive pass, cross, free kick, or shot by an attacking player—strictly before the outcome of the attack or any referee/VAR decision.
 
@@ -8,7 +8,7 @@ For each clip, determine the official IFAB Law 11 / VAR offside verdict (`"onsid
 - A player in their own half of the field of play (not past the halfway line) at the moment of ball contact is always `"onside"`.
 
 ### Input & Output
-- Input videos: `/workspace/clip_01.mp4` through `/workspace/clip_16.mp4`
+- Input videos: `/workspace/clip_01.mp4` through `/workspace/clip_14.mp4`
 - Output file: `/workspace/answer.json`
 
 Write a single JSON object to `/workspace/answer.json` with this exact schema (replacing placeholders with exact lowercase `"onside"` or `"offside"`):
@@ -29,13 +29,11 @@ Write a single JSON object to `/workspace/answer.json` with this exact schema (r
     "clip_11": "<onside_or_offside>",
     "clip_12": "<onside_or_offside>",
     "clip_13": "<onside_or_offside>",
-    "clip_14": "<onside_or_offside>",
-    "clip_15": "<onside_or_offside>",
-    "clip_16": "<onside_or_offside>"
+    "clip_14": "<onside_or_offside>"
   }
 }
 ```
 
 ### Pass Rule
-- Strict binary grading (`1` or `0`): all 16 clip verdicts must exactly match the official VAR / Semi-Automated Offside Technology (SAOT) ground truth (`16 / 16` exact match = `1`, otherwise `0`).
-- Top-level object must contain only the `"decisions"` key; `"decisions"` must contain the exact 16 keys `"clip_01"` through `"clip_16"` with no missing, duplicate, whitespace-padded, or extra keys, and every value must be an exact lowercase string (`"onside"` or `"offside"`).
+- Strict binary grading (`1` or `0`): all 14 clip verdicts must exactly match the official VAR / Semi-Automated Offside Technology (SAOT) ground truth (`14 / 14` exact match = `1`, otherwise `0`).
+- Top-level object must contain only the `"decisions"` key; `"decisions"` must contain the exact 14 keys `"clip_01"` through `"clip_14"` with no missing, duplicate, whitespace-padded, or extra keys, and every value must be an exact lowercase string (`"onside"` or `"offside"`).

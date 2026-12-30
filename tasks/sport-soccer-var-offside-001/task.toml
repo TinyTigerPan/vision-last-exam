@@ -7,7 +7,7 @@ artifacts = [
 [task]
 name = "vle/sport-soccer-var-offside-001"
 version = "0.1.0"
-description = "Adjudicate sixteen tight-call Serie A and Supercoppa Italiana VAR/SAOT offside sequences from uncut 25 fps wide-angle broadcast clips cropped of scoreboards and truncated strictly before outcomes or VAR graphics."
+description = "Adjudicate fourteen tight-call Serie A and Supercoppa Italiana VAR/SAOT offside sequences from uncut 25 fps wide-angle broadcast clips cropped of scoreboards and truncated strictly before outcomes or VAR graphics."
 keywords = ["vle", "superhuman-vision", "projective-geometry", "homography", "soccer", "offside", "var", "sport"]
 
 [metadata]
@@ -16,15 +16,15 @@ domain = "D07 Competitive Sports"
 capability = "III. Super-Decoding"
 modality = "silent_video"
 source_platform = "youtube,dailymotion"
-source_id = "GgzfqW03Izk,eP_cHSqdVU0,8UThxV3IHh4,dC6DwrxLmkA,xa753bo,9SHjSgaS5cQ,7zHvRVuVsKY,O2vD7ciyg6c,TUs4tmgXgRQ,M0pV9e5BjTo,X-zI11sEsg8,u1kmQ5SxtJQ,fWtrUVVkeVQ,E3Wwx_HwXUk,LX_HpCpca-8"
+source_id = "u1kmQ5SxtJQ,9SHjSgaS5cQ,fWtrUVVkeVQ,GgzfqW03Izk,7zHvRVuVsKY,eP_cHSqdVU0,xa753bo,TUs4tmgXgRQ,8UThxV3IHh4,E3Wwx_HwXUk,M0pV9e5BjTo,X-zI11sEsg8,dC6DwrxLmkA"
 source_license = "YouTube-and-Dailymotion-Standard-Academic-Research"
 face_policy = "public_broadcast_exception"
 audio_removed = true
 video_resolution = "1920x672"
 video_fps = 25
-video_duration_sec = 37.04
-clip_count = 16
-reward_rule = "binary pass/fail {0, 1}: 1 iff all 16/16 VAR/SAOT offside verdicts match exact ground truth (onside vs offside)"
+video_duration_sec = 31.84
+clip_count = 14
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 14/14 VAR/SAOT offside verdicts match exact ground truth (onside vs offside)"
 
 [agent]
 timeout_sec = 7200

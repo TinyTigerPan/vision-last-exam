@@ -6,32 +6,30 @@
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "date": "2026-12-30",
-      "duration": "19m16s",
-      "tool_calls": 161,
+      "duration": "20m16s",
+      "tool_calls": 119,
       "web_search": 0,
       "reward": 0,
-      "correct": 9,
-      "total": 16,
-      "accuracy": 0.5625,
+      "correct": 5,
+      "total": 14,
+      "accuracy": 0.3571,
       "predictions": {
         "clip_01": "offside",
         "clip_02": "onside",
-        "clip_03": "onside",
-        "clip_04": "onside",
+        "clip_03": "offside",
+        "clip_04": "offside",
         "clip_05": "onside",
         "clip_06": "onside",
         "clip_07": "onside",
         "clip_08": "onside",
-        "clip_09": "onside",
-        "clip_10": "offside",
+        "clip_09": "offside",
+        "clip_10": "onside",
         "clip_11": "onside",
-        "clip_12": "offside",
+        "clip_12": "onside",
         "clip_13": "onside",
-        "clip_14": "onside",
-        "clip_15": "onside",
-        "clip_16": "onside"
+        "clip_14": "onside"
       },
-      "failure_attribution": "Zero schema, formatting, or timeout errors (19m16s, 161 offline exec calls, 190+ extracted crop/zoom frames across all 16 clips). Missed 7/16 across both classes (6 offside->onside, 1 onside->offside): clip_05 (+507px 2D x-inv across 6-yd box), clip_06 (10-player steep skew, VAR NO PENALTY), clip_07 (49 refs; 3D SAOT head/torso lean offside while feet stay onside in 12-player shadow box), clip_09 (3D SAOT IFAB Law 11 GK-out-of-goal second-last-opponent trap), clip_11 (3rd consecutive Astra xhigh miss on 3D SAOT crowded-box post rebound), clip_12 (3D SAOT elevated behind-the-ball cross miscalled offside), and clip_16 (crowded 12-player GK-parry rebound with hidden attacker behind defender #2)."
+      "failure_attribution": "Zero schema, formatting, or timeout errors (20m16s, 119 offline exec calls, 21-35 inspections per clip). Missed 9/14 across both classes (6 offside->onside, 3 onside->offside), including 5/6 direct 3D SAOT clips: clip_01 (SAOT behind-the-ball elevated cross), clip_02 (steep-skew VAR NO PENALTY), clip_03 (own-half halfway-line stride), clip_05 (SAOT head/torso lean offside while feet stay onside), clip_07 (+507px 2D inv across 6-yd box), clip_08 (SAOT GK-out Law 11 trap; also misidentified a 2nd-phase restart as a corner), clip_09 (airborne boot behind-the-ball), clip_11 (SAOT 6-yd overlap), and clip_12 (SAOT crowded post rebound). Across 2 independent airgapped xhigh runs on these exact 14 clips, Astra failed both (8/14 and 5/14, reward=0), missing 01, 02, 05, 07, 08, 12 in both runs."
     }
   ]
 }
