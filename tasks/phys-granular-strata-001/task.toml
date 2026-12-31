@@ -8,12 +8,12 @@ artifacts = [
 name = "vle/phys-granular-strata-001"
 version = "0.1.0"
 description = "Match ten silent overhead laboratory granular-sandbox shortening videos (truncated before post-shortening covering and vertical slicing) injectively to their ten true grayscale vertical cross-sections among eighteen same-apparatus candidates (ten true reveals plus eight unused disjoint hard decoys)."
-keywords = ["vle", "superhuman-vision", "hyper-capacity", "granular-mechanics", "sandbox-shortening", "subsurface-stratigraphy", "cross-section", "injection", "physics"]
+keywords = ["vle", "superhuman-vision", "super-decoding", "granular-mechanics", "sandbox-shortening", "subsurface-stratigraphy", "cross-section", "injection", "physics"]
 
 [metadata]
 benchmark = "Vision's Last Exam (VLE)"
 domain = "D01 Physical Sciences"
-capability = "II. Hyper-Capacity"
+capability = "III. Super-Decoding"
 modality = "silent_video"
 source_platform = "gfz_data_services"
 source_id = "10.5880/fidgeo.2026.031,10.5880/fidgeo.2025.111"
