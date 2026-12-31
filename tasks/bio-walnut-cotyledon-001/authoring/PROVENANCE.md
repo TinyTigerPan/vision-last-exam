@@ -25,4 +25,4 @@
 |section_A|A|Walnut1|52(0)|section_J|C|Walnut18|46(0)|
 |section_C|B|Walnut24|50(0)|section_L|A|Walnut34|42(180)|
 |section_F|C|Walnut10|46(180)|section_N|C|Walnut38|50(180)|
-|section_I|B|Walnut36|44(0)|section_O|B|Walnut17|46(180)|
+|section_I|B|Walnut36|44(0)|section_O|B|Walnut17|40(180)|
