@@ -5,6 +5,31 @@
     {
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
+      "revision": "post_clip09_replacement",
+      "reward": 1,
+      "correct": 10,
+      "total": 10,
+      "accuracy": 1.0,
+      "tokens_used": 324298,
+      "duration_sec": 740,
+      "predictions": {
+        "clip_01": "retained",
+        "clip_02": "retained",
+        "clip_03": "transferred",
+        "clip_04": "retained",
+        "clip_05": "retained",
+        "clip_06": "transferred",
+        "clip_07": "transferred",
+        "clip_08": "retained",
+        "clip_09": "transferred",
+        "clip_10": "transferred"
+      },
+      "failure_attribution": "Zero schema, formatting, or timeout errors (12m20s, 324k tokens, multi-pass zoomed 1-frame contact sheets). Solved 10/10 (reward=1) on this run while noting clips 06 and 08 remained least certain due to occlusion, directly confirming objective visual solvability of the replacement clip_09 (f=32-35) alongside prior xhigh/high failures (4/10 and 3/10) on the same core 9 clips."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "revision": "pre_clip09_replacement",
       "reward": 0,
       "correct": 4,
       "total": 10,

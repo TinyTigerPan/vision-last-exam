@@ -16,13 +16,13 @@ domain = "D08 Games & Magic"
 capability = "I. Micro-Perception"
 modality = "silent_video"
 source_platform = "youtube"
-source_id = "nzjbVBskNvQ,oQkTPZSz8-s,zTZrpXoYBwI,fYKlITqs7zM"
+source_id = "nzjbVBskNvQ,oQkTPZSz8-s,fYKlITqs7zM"
 source_license = "YouTube-Standard-Academic-Research"
 face_policy = "strict_zero_face"
 audio_removed = true
 video_resolution = "1280x720"
 video_fps = 59.94
-video_duration_sec = 17.42
+video_duration_sec = 17.28
 clip_count = 10
 reward_rule = "binary pass/fail {0, 1}: 1 iff all 10/10 single-coin transfer clips match exact ground truth (transferred vs retained)"
 
