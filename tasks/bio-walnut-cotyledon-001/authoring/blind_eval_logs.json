@@ -1,0 +1,44 @@
+{
+  "task_id": "bio-walnut-cotyledon-001",
+  "evaluation_setting": "airgapped (web_search=0, no network, local Python/OpenCV/FFmpeg/PIL enabled; isolated workspace with instruction.md and 28 media assets only)",
+  "runs": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "run_id": "mine-a90c9c17",
+      "exit_code": 0,
+      "reward": 0,
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0,
+      "is_injective": true,
+      "error": null,
+      "predictions": {
+        "clip_01": "section_B",
+        "clip_02": "section_G",
+        "clip_03": "section_E",
+        "clip_04": "section_M",
+        "clip_05": "section_Q",
+        "clip_06": "section_I",
+        "clip_07": "section_A",
+        "clip_08": "section_L",
+        "clip_09": "section_F",
+        "clip_10": "section_K"
+      },
+      "failure_attribution": "Zero schema, injection, or timeout errors. Scored 0/10 (0.0%, reward=0): every single walnut peel missed its true deep meridional cross-section. Four predictions chose unused disjoint hard decoys (clip_06->I, clip_07->A, clip_08->L, clip_09->F), while the other six swapped deep sections across oblique-cleavage, vertical-pillar, and fused-heart clusters, confirming 3D botanical tomography across a 6.0 mm blind wall is the core visual bottleneck."
+    }
+  ],
+  "non_visual_and_cv_baselines": {
+    "prompt_only_alphabetical": {
+      "correct": 0,
+      "total": 10,
+      "reward": 0
+    },
+    "classical_and_domain_adversarial_cv": {
+      "max_correct": 3,
+      "total": 10,
+      "reward": 0,
+      "note": "14 classical CV and custom 3D botanical CT adversarial baselines (luminance, 32-bin full/ROI histogram, 2D radial FFT, NCC, Sobel, ORB, 1D exact cut-line/band-avg/FFT, 3D optical-flow advection extrapolation, 3-zone/5-zone energy, and dark-cleft slope extrapolation) all score 0/10 to 3/10 (all 7 custom physics baselines score 0-1/10, reward=0)."
+    }
+  }
+}

@@ -1,0 +1,44 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-walnut-cotyledon-001"
+version = "0.1.0"
+description = "Match ten silent shallow upper-polar-cap micro-CT peel videos of intact Juglans regia walnuts injectively to their hidden deep lower-interior orthogonal meridional cross-sections (across a 6.0 mm solid-walnut blind wall) among eighteen candidates (ten true matches plus eight disjoint specimen hard decoys)."
+keywords = ["vle", "superhuman-vision", "super-decoding", "micro-ct", "botany", "walnut", "3d-tomography", "cross-section", "injection", "biology"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.2686726,10.5281/zenodo.2686971,10.5281/zenodo.2687387,10.5281/zenodo.2687635,10.5281/zenodo.2687897,10.5281/zenodo.2688112"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "448x384"
+video_fps = 6
+video_duration_sec = 61.67
+clip_count = 10
+image_count = 18
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 10 shallow upper-cap walnut micro-CT peel videos are matched strictly injectively to their exact deep orthogonal meridional cross-sections among section_A..section_R"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

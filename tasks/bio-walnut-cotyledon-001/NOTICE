@@ -1,0 +1,13 @@
+Third-Party Attribution Notice for `bio-walnut-cotyledon-001`
+
+Source dataset (CC-BY-4.0, Zenodo / CWI FleX-ray Lab):
+- H. Der Sarkissian, F. Lucka, M. van Eijnatten, G. Colacicco, S. B. Coban, and K. J. Batenburg,
+  "A cone-beam X-ray computed tomography data collection designed for machine learning,"
+  Scientific Data 6, 215 (2019), https://doi.org/10.1038/s41597-019-0235-y
+- Zenodo repositories (42 Walnuts full_AGD_50 isotropic reconstructions):
+  https://doi.org/10.5281/zenodo.2686726, 2686971, 2687387, 2687635, 2687897, 2688112
+
+Modifications applied for VLE evaluation:
+- 18 strictly disjoint walnut CT volumes were canonically aligned along the vertical suture axis and 45-degree bi-cotyledon meridian, with balanced 0/180-degree polar rolls.
+- Shallow upper-cap axial slabs (d = 5.2-8.8 mm, 37 slices) were rendered with border transect markers into silent H.264 MP4 clips (448x384, 6 fps) with stripped container metadata.
+- Deep meridional slices (d = 14.8-27.2 mm, separated by a 6.0 mm blind wall) were cropped strictly inside the internal cavity (zero outer shell silhouettes), contrast-normalized as 8-bit grayscale PNGs (416x250), and stripped of EXIF/PNG metadata.

@@ -1,0 +1,615 @@
+{
+  "task_id": "bio-walnut-cotyledon-001",
+  "matches": {
+    "clip_01": "section_K",
+    "clip_02": "section_D",
+    "clip_03": "section_Q",
+    "clip_04": "section_G",
+    "clip_05": "section_M",
+    "clip_06": "section_B",
+    "clip_07": "section_P",
+    "clip_08": "section_E",
+    "clip_09": "section_R",
+    "clip_10": "section_H"
+  },
+  "valid_sections": [
+    "section_A",
+    "section_B",
+    "section_C",
+    "section_D",
+    "section_E",
+    "section_F",
+    "section_G",
+    "section_H",
+    "section_I",
+    "section_J",
+    "section_K",
+    "section_L",
+    "section_M",
+    "section_N",
+    "section_O",
+    "section_P",
+    "section_Q",
+    "section_R"
+  ],
+  "clips": {
+    "clip_01": {
+      "answer": "section_K",
+      "cluster": "B_vertical_fork",
+      "walnut_id": "Walnut8",
+      "zenodo_record": 2686726,
+      "source_file": "Walnut8.zip/Walnut8/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2686726",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "voxel_size_mm": 0.1,
+      "z0_pedicel_slice": 46,
+      "peel_z_slices": [
+        98,
+        134
+      ],
+      "peel_depth_mm": [
+        5.2,
+        8.8
+      ],
+      "blind_wall_mm": 6.0,
+      "core_z_slices": [
+        194,
+        318
+      ],
+      "core_depth_mm": [
+        14.8,
+        27.2
+      ],
+      "core_width_mm": 20.8,
+      "suture_phi_deg": 177.0,
+      "meridian_rot_deg": 132.0,
+      "rigid_roll_180_deg": 0,
+      "encoded_frames": 37,
+      "specimen_mm": {
+        "height": 39.2,
+        "width_septum": 32.6,
+        "width_suture": 32.0
+      },
+      "physics_cue": "Two broad plump cotyledon domes press symmetrically against a razor-straight vertical central cleavage plane right along the cut midline; across the 6.0 mm blind wall this exact vertical cleavage plunges straight down-center between two massive solid pillars.",
+      "proof_file": "clip_01_reveal.jpg"
+    },
+    "clip_02": {
+      "answer": "section_D",
+      "cluster": "A_oblique_cleft",
+      "walnut_id": "Walnut6",
+      "zenodo_record": 2686726,
+      "source_file": "Walnut6.zip/Walnut6/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2686726",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "voxel_size_mm": 0.1,
+      "z0_pedicel_slice": 40,
+      "peel_z_slices": [
+        92,
+        128
+      ],
+      "peel_depth_mm": [
+        5.2,
+        8.8
+      ],
+      "blind_wall_mm": 6.0,
+      "core_z_slices": [
+        188,
+        312
+      ],
+      "core_depth_mm": [
+        14.8,
+        27.2
+      ],
+      "core_width_mm": 20.8,
+      "suture_phi_deg": 169.0,
+      "meridian_rot_deg": 124.0,
+      "rigid_roll_180_deg": 0,
+      "encoded_frames": 37,
+      "specimen_mm": {
+        "height": 41.4,
+        "width_septum": 32.7,
+        "width_suture": 33.4
+      },
+      "physics_cue": "The central inter-cotyledon dark cleft enters slightly right-of-center and drifts steadily leftward with depth beneath a swelling upper-left lobe; across the 6.0 mm blind wall it continues as a sharp ~35-deg upper-right to bottom-left diagonal cleavage channel.",
+      "proof_file": "clip_02_reveal.jpg"
+    },
+    "clip_03": {
+      "answer": "section_Q",
+      "cluster": "C_fused_heart",
+      "walnut_id": "Walnut15",
+      "zenodo_record": 2686971,
+      "source_file": "Walnut15.zip/Walnut15/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2686971",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "voxel_size_mm": 0.1,
+      "z0_pedicel_slice": 40,
+      "peel_z_slices": [
+        92,
+        128
+      ],
+      "peel_depth_mm": [
+        5.2,
+        8.8
+      ],
+      "blind_wall_mm": 6.0,
+      "core_z_slices": [
+        188,
+        312
+      ],
+      "core_depth_mm": [
+        14.8,
+        27.2
+      ],
+      "core_width_mm": 20.8,
+      "suture_phi_deg": 174.0,
+      "meridian_rot_deg": 129.0,
+      "rigid_roll_180_deg": 0,
+      "encoded_frames": 37,
+      "specimen_mm": {
+        "height": 40.2,
+        "width_septum": 32.1,
+        "width_suture": 31.5
+      },
+      "physics_cue": "Symmetric rounded upper cotyledon domes enclose a tight centered bowl-shaped woody placental cup flanked by narrow outer air arcs; across the 6.0 mm blind wall both lobes fuse cleanly below a crisp top-center V-notch into a broad solid lower heart bridge.",
+      "proof_file": "clip_03_reveal.jpg"
+    },
+    "clip_04": {
+      "answer": "section_G",
+      "cluster": "A_oblique_cleft",
+      "walnut_id": "Walnut4",
+      "zenodo_record": 2686726,
+      "source_file": "Walnut4.zip/Walnut4/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2686726",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "voxel_size_mm": 0.1,
+      "z0_pedicel_slice": 52,
+      "peel_z_slices": [
+        104,
+        140
+      ],
+      "peel_depth_mm": [
+        5.2,
+        8.8
+      ],
+      "blind_wall_mm": 6.0,
+      "core_z_slices": [
+        200,
+        324
+      ],
+      "core_depth_mm": [
+        14.8,
+        27.2
+      ],
+      "core_width_mm": 20.8,
+      "suture_phi_deg": 79.0,
+      "meridian_rot_deg": 34.0,
+      "rigid_roll_180_deg": 180,
+      "encoded_frames": 37,
+      "specimen_mm": {
+        "height": 40.8,
+        "width_septum": 32.8,
+        "width_suture": 30.7
+      },
+      "physics_cue": "The right-side upper cotyledon lobe is excavated by a deep inner-right oblique cavern sweeping outward-right while a woody septal rib points down-left; across the 6.0 mm blind wall this cavern plunges down-right as a bold curved channel with a fine lower-left diagonal fissure.",
+      "proof_file": "clip_04_reveal.jpg"
+    },
+    "clip_05": {
+      "answer": "section_M",
+      "cluster": "B_vertical_fork",
+      "walnut_id": "Walnut9",
+      "zenodo_record": 2686971,
+      "source_file": "Walnut9.zip/Walnut9/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2686971",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "voxel_size_mm": 0.1,
+      "z0_pedicel_slice": 42,
+      "peel_z_slices": [
+        94,
+        130
+      ],
+      "peel_depth_mm": [
+        5.2,
+        8.8
+      ],
+      "blind_wall_mm": 6.0,
+      "core_z_slices": [
+        190,
+        314
+      ],
+      "core_depth_mm": [
+        14.8,
+        27.2
+      ],
+      "core_width_mm": 20.8,
+      "suture_phi_deg": 4.0,
+      "meridian_rot_deg": -41.0,
+      "rigid_roll_180_deg": 180,
+      "encoded_frames": 37,
+      "specimen_mm": {
+        "height": 40.8,
+        "width_septum": 34.0,
+        "width_suture": 32.8
+      },
+      "physics_cue": "An unusually wide dark central cavern separates deeply retracted scalloped outer lobe walls along the cut plane; across the 6.0 mm blind wall this wide central cavity forks cleanly downward into twin diverging dark legs forming a bold inverted-Y hollow arch.",
+      "proof_file": "clip_05_reveal.jpg"
+    },
+    "clip_06": {
+      "answer": "section_B",
+      "cluster": "C_fused_heart",
+      "walnut_id": "Walnut7",
+      "zenodo_record": 2686726,
+      "source_file": "Walnut7.zip/Walnut7/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2686726",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "voxel_size_mm": 0.1,
+      "z0_pedicel_slice": 40,
+      "peel_z_slices": [
+        92,
+        128
+      ],
+      "peel_depth_mm": [
+        5.2,
+        8.8
+      ],
+      "blind_wall_mm": 6.0,
+      "core_z_slices": [
+        188,
+        312
+      ],
+      "core_depth_mm": [
+        14.8,
+        27.2
+      ],
+      "core_width_mm": 20.8,
+      "suture_phi_deg": 176.0,
+      "meridian_rot_deg": 131.0,
+      "rigid_roll_180_deg": 0,
+      "encoded_frames": 37,
+      "specimen_mm": {
+        "height": 40.8,
+        "width_septum": 29.8,
+        "width_suture": 29.6
+      },
+      "physics_cue": "Strong left-right lobe asymmetry appears along the cut plane: a massive plump left lobe extends past center while the right lobe is deeply excavated by a wide dark vertical air channel; across the 6.0 mm blind wall this forms a broad solid left-center heart bounded on the right by a deep vertical canyon.",
+      "proof_file": "clip_06_reveal.jpg"
+    },
+    "clip_07": {
+      "answer": "section_P",
+      "cluster": "A_oblique_cleft",
+      "walnut_id": "Walnut28",
+      "zenodo_record": 2687635,
+      "source_file": "Walnut28.zip/Walnut28/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2687635",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "voxel_size_mm": 0.1,
+      "z0_pedicel_slice": 40,
+      "peel_z_slices": [
+        92,
+        128
+      ],
+      "peel_depth_mm": [
+        5.2,
+        8.8
+      ],
+      "blind_wall_mm": 6.0,
+      "core_z_slices": [
+        188,
+        312
+      ],
+      "core_depth_mm": [
+        14.8,
+        27.2
+      ],
+      "core_width_mm": 20.8,
+      "suture_phi_deg": 162.0,
+      "meridian_rot_deg": 117.0,
+      "rigid_roll_180_deg": 180,
+      "encoded_frames": 37,
+      "specimen_mm": {
+        "height": 41.0,
+        "width_septum": 33.2,
+        "width_suture": 32.4
+      },
+      "physics_cue": "A wide upper-center-right dark trough beside a plump left lobe feeds a tight woody septum fork along the cut plane; across the 6.0 mm blind wall this descends into a crisp vertical-center cleavage channel paired with a parallel narrow right-side vertical slot separating a slender right pillar from a broad left lobe.",
+      "proof_file": "clip_07_reveal.jpg"
+    },
+    "clip_08": {
+      "answer": "section_E",
+      "cluster": "B_vertical_fork",
+      "walnut_id": "Walnut13",
+      "zenodo_record": 2686971,
+      "source_file": "Walnut13.zip/Walnut13/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2686971",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "voxel_size_mm": 0.1,
+      "z0_pedicel_slice": 44,
+      "peel_z_slices": [
+        96,
+        132
+      ],
+      "peel_depth_mm": [
+        5.2,
+        8.8
+      ],
+      "blind_wall_mm": 6.0,
+      "core_z_slices": [
+        192,
+        316
+      ],
+      "core_depth_mm": [
+        14.8,
+        27.2
+      ],
+      "core_width_mm": 20.8,
+      "suture_phi_deg": 5.0,
+      "meridian_rot_deg": -40.0,
+      "rigid_roll_180_deg": 180,
+      "encoded_frames": 37,
+      "specimen_mm": {
+        "height": 39.4,
+        "width_septum": 32.0,
+        "width_suture": 31.6
+      },
+      "physics_cue": "A compact woody septum cup sits dead-on midline beside a deep curved inner-left sulcus and a broad solid right cotyledon dome; across the 6.0 mm blind wall the central vertical cleft plunges straight downward alongside a curving left-flank dark arc bounding the broad right pillar.",
+      "proof_file": "clip_08_reveal.jpg"
+    },
+    "clip_09": {
+      "answer": "section_R",
+      "cluster": "C_fused_heart",
+      "walnut_id": "Walnut14",
+      "zenodo_record": 2686971,
+      "source_file": "Walnut14.zip/Walnut14/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2686971",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "voxel_size_mm": 0.1,
+      "z0_pedicel_slice": 44,
+      "peel_z_slices": [
+        96,
+        132
+      ],
+      "peel_depth_mm": [
+        5.2,
+        8.8
+      ],
+      "blind_wall_mm": 6.0,
+      "core_z_slices": [
+        192,
+        316
+      ],
+      "core_depth_mm": [
+        14.8,
+        27.2
+      ],
+      "core_width_mm": 20.8,
+      "suture_phi_deg": 175.0,
+      "meridian_rot_deg": 130.0,
+      "rigid_roll_180_deg": 180,
+      "encoded_frames": 37,
+      "specimen_mm": {
+        "height": 39.6,
+        "width_septum": 32.1,
+        "width_suture": 29.8
+      },
+      "physics_cue": "A broad plump left cotyledon dome contrasts with a deep upper-right dark V-bay and smaller outer-right lobe along the cut plane; across the 6.0 mm blind wall the wide upper-right cavern plunges down-left into a crisp diagonal fissure flanking a solid left-center heart and an elongated detached right-margin lobe island.",
+      "proof_file": "clip_09_reveal.jpg"
+    },
+    "clip_10": {
+      "answer": "section_H",
+      "cluster": "A_oblique_cleft",
+      "walnut_id": "Walnut16",
+      "zenodo_record": 2686971,
+      "source_file": "Walnut16.zip/Walnut16/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2686971",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "voxel_size_mm": 0.1,
+      "z0_pedicel_slice": 40,
+      "peel_z_slices": [
+        92,
+        128
+      ],
+      "peel_depth_mm": [
+        5.2,
+        8.8
+      ],
+      "blind_wall_mm": 6.0,
+      "core_z_slices": [
+        188,
+        312
+      ],
+      "core_depth_mm": [
+        14.8,
+        27.2
+      ],
+      "core_width_mm": 20.8,
+      "suture_phi_deg": 1.0,
+      "meridian_rot_deg": -44.0,
+      "rigid_roll_180_deg": 0,
+      "encoded_frames": 37,
+      "specimen_mm": {
+        "height": 39.0,
+        "width_septum": 33.6,
+        "width_suture": 31.6
+      },
+      "physics_cue": "A steep dark left-of-center vertical air bay flanks a central woody septal crest and a broad upper-right dark pocket along the cut plane; across the 6.0 mm blind wall the left vertical channel plunges cleanly downward while the right bay wraps beneath a rounded central-right bridge forming a sweeping curved lower arch.",
+      "proof_file": "clip_10_reveal.jpg"
+    }
+  },
+  "decoys": {
+    "section_A": {
+      "cluster": "A_oblique_cleft",
+      "walnut_id": "Walnut1",
+      "zenodo_record": 2686726,
+      "source_file": "Walnut1.zip/Walnut1/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2686726",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "z0_pedicel_slice": 52,
+      "core_z_slices": [
+        200,
+        324
+      ],
+      "suture_phi_deg": 168.0,
+      "meridian_rot_deg": 123.0,
+      "rigid_roll_180_deg": 0,
+      "specimen_mm": {
+        "height": 40.8,
+        "width_septum": 32.8,
+        "width_suture": 32.9
+      },
+      "description": "Unused hard decoy: curved left-of-center dark fissure plunging down-left beside a fine right-side diagonal crease."
+    },
+    "section_C": {
+      "cluster": "B_vertical_fork",
+      "walnut_id": "Walnut24",
+      "zenodo_record": 2687387,
+      "source_file": "Walnut24.zip/Walnut24/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2687387",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "z0_pedicel_slice": 40,
+      "core_z_slices": [
+        188,
+        312
+      ],
+      "suture_phi_deg": 84.0,
+      "meridian_rot_deg": 39.0,
+      "rigid_roll_180_deg": 0,
+      "specimen_mm": {
+        "height": 40.0,
+        "width_septum": 33.4,
+        "width_suture": 32.6
+      },
+      "description": "Unused hard decoy: narrow top-center V-notch feeding a sharp vertical-forking inverted-Y fissure with twin curved flanking channels."
+    },
+    "section_F": {
+      "cluster": "C_fused_heart",
+      "walnut_id": "Walnut10",
+      "zenodo_record": 2686971,
+      "source_file": "Walnut10.zip/Walnut10/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2686971",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "z0_pedicel_slice": 40,
+      "core_z_slices": [
+        188,
+        312
+      ],
+      "suture_phi_deg": 178.0,
+      "meridian_rot_deg": 133.0,
+      "rigid_roll_180_deg": 180,
+      "specimen_mm": {
+        "height": 40.8,
+        "width_septum": 31.6,
+        "width_suture": 30.9
+      },
+      "description": "Unused hard decoy: plump rounded solid central heart framed on the left by a smooth curved dark crescent bay."
+    },
+    "section_I": {
+      "cluster": "B_vertical_fork",
+      "walnut_id": "Walnut36",
+      "zenodo_record": 2687897,
+      "source_file": "Walnut36.zip/Walnut36/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2687897",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "z0_pedicel_slice": 40,
+      "core_z_slices": [
+        188,
+        312
+      ],
+      "suture_phi_deg": 96.0,
+      "meridian_rot_deg": 51.0,
+      "rigid_roll_180_deg": 0,
+      "specimen_mm": {
+        "height": 39.8,
+        "width_septum": 30.0,
+        "width_suture": 30.2
+      },
+      "description": "Unused hard decoy: crisp vertical dark central channel running top-to-bottom through midline flanked by scalloped dark marginal bays."
+    },
+    "section_J": {
+      "cluster": "C_fused_heart",
+      "walnut_id": "Walnut18",
+      "zenodo_record": 2687387,
+      "source_file": "Walnut18.zip/Walnut18/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2687387",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "z0_pedicel_slice": 40,
+      "core_z_slices": [
+        188,
+        312
+      ],
+      "suture_phi_deg": 179.0,
+      "meridian_rot_deg": 134.0,
+      "rigid_roll_180_deg": 0,
+      "specimen_mm": {
+        "height": 40.4,
+        "width_septum": 33.3,
+        "width_suture": 31.9
+      },
+      "description": "Unused hard decoy: tight top-center woody notch resting atop a wide solid fused heart with subtle hairline left-diagonal crease."
+    },
+    "section_L": {
+      "cluster": "A_oblique_cleft",
+      "walnut_id": "Walnut34",
+      "zenodo_record": 2687897,
+      "source_file": "Walnut34.zip/Walnut34/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2687897",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "z0_pedicel_slice": 40,
+      "core_z_slices": [
+        188,
+        312
+      ],
+      "suture_phi_deg": 76.0,
+      "meridian_rot_deg": 31.0,
+      "rigid_roll_180_deg": 180,
+      "specimen_mm": {
+        "height": 41.2,
+        "width_septum": 30.4,
+        "width_suture": 31.0
+      },
+      "description": "Unused hard decoy: broad top-center cavern narrowing into a crisp right-leaning diagonal cleft with a fine left-diagonal branch."
+    },
+    "section_N": {
+      "cluster": "C_fused_heart",
+      "walnut_id": "Walnut38",
+      "zenodo_record": 2688112,
+      "source_file": "Walnut38.zip/Walnut38/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2688112",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "z0_pedicel_slice": 40,
+      "core_z_slices": [
+        188,
+        312
+      ],
+      "suture_phi_deg": 160.0,
+      "meridian_rot_deg": 115.0,
+      "rigid_roll_180_deg": 180,
+      "specimen_mm": {
+        "height": 39.6,
+        "width_septum": 31.9,
+        "width_suture": 32.1
+      },
+      "description": "Unused hard decoy: wide fused central heart pierced by a narrow top-left cleft and slender left-side vertical bay."
+    },
+    "section_O": {
+      "cluster": "B_vertical_fork",
+      "walnut_id": "Walnut17",
+      "zenodo_record": 2687387,
+      "source_file": "Walnut17.zip/Walnut17/Reconstructions/full_AGD_50_*.tiff",
+      "source_url": "https://doi.org/10.5281/zenodo.2687387",
+      "creator": "Der Sarkissian et al. (CWI FleX-ray Lab, Scientific Data 6, 215, 2019, CC-BY-4.0)",
+      "z0_pedicel_slice": 40,
+      "core_z_slices": [
+        188,
+        312
+      ],
+      "suture_phi_deg": 5.0,
+      "meridian_rot_deg": -40.0,
+      "rigid_roll_180_deg": 180,
+      "specimen_mm": {
+        "height": 41.0,
+        "width_septum": 33.0,
+        "width_suture": 32.3
+      },
+      "description": "Unused hard decoy: bold vertical left-of-center cleavage cleft flanked by a deep curved left-side dark pouch."
+    }
+  }
+}
