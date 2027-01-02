@@ -1,0 +1,16 @@
+Third-Party Dataset Attribution Notice — comm-hanzi-ductus-001
+
+This task derives 32 standardized grayscale handwriting scan excerpts from the
+CASIA-HWDB2.2 Offline Chinese Handwriting Database (Bundle C, Pages 14-18).
+
+- Dataset: CASIA-HWDB2.2 (HWDB2.2Train.zip / HWDB2.2Test.zip)
+- Source: National Laboratory of Pattern Recognition (NLPR), Institute of
+  Automation, Chinese Academy of Sciences (CASIA)
+- URL: https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html
+- Reference: Cheng-Lin Liu, Fei Yin, Da-Han Wang, and Qiu-Feng Wang,
+  "CASIA Online and Offline Chinese Handwriting Databases," Proc. 11th
+  International Conference on Document Analysis and Recognition (ICDAR),
+  Beijing, China, Sept. 2011, pp. 37-41.
+- Terms: Freely downloadable for academic research use (no application form
+  required since 2020). Used strictly for non-commercial academic benchmark
+  evaluation in Vision's Last Exam (VLE).

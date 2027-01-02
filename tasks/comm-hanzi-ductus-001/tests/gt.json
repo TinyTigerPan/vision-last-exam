@@ -1,0 +1,1174 @@
+{
+  "task_id": "comm-hanzi-ductus-001",
+  "attributions": {
+    "excerpt_01": "writer_12",
+    "excerpt_02": "writer_04",
+    "excerpt_03": "writer_14",
+    "excerpt_04": "writer_08",
+    "excerpt_05": "writer_02",
+    "excerpt_06": "writer_13",
+    "excerpt_07": "writer_10",
+    "excerpt_08": "writer_06",
+    "excerpt_09": "writer_15",
+    "excerpt_10": "writer_12",
+    "excerpt_11": "writer_03",
+    "excerpt_12": "writer_08",
+    "excerpt_13": "writer_14",
+    "excerpt_14": "writer_02",
+    "excerpt_15": "writer_04",
+    "excerpt_16": "writer_13"
+  },
+  "valid_writers": [
+    "writer_01",
+    "writer_02",
+    "writer_03",
+    "writer_04",
+    "writer_05",
+    "writer_06",
+    "writer_07",
+    "writer_08",
+    "writer_09",
+    "writer_10",
+    "writer_11",
+    "writer_12",
+    "writer_13",
+    "writer_14",
+    "writer_15",
+    "writer_16"
+  ],
+  "allow_repeats": true,
+  "combinatorial_space": "16^16 = 1.84467e19",
+  "random_guess_probability": 5.421e-20,
+  "normalized_char_height_px": 52.0,
+  "normalized_line_pitch_px": 110,
+  "calibrated_pre_psf_stroke_width_px": 3.8,
+  "optical_psf_sigma_px": 0.72,
+  "zero_rotation": true,
+  "ref_union_hanzi_count": 53,
+  "writer_usage_counts": {
+    "writer_01": 0,
+    "writer_02": 2,
+    "writer_03": 1,
+    "writer_04": 2,
+    "writer_05": 0,
+    "writer_06": 1,
+    "writer_07": 0,
+    "writer_08": 2,
+    "writer_09": 0,
+    "writer_10": 1,
+    "writer_11": 0,
+    "writer_12": 2,
+    "writer_13": 2,
+    "writer_14": 2,
+    "writer_15": 1,
+    "writer_16": 0
+  },
+  "reference_mapping": {
+    "writer_01": {
+      "casia_wid": "663",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "663-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗",
+        "察团”,不久前在内蒙古自治区乌拉特后旗境"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文化考",
+        "察团”,不久前在内蒙古自治区乌拉特后旗境内考察认为,乌拉"
+      ],
+      "raw_ch_h_px": [
+        72.0,
+        66.96
+      ],
+      "rendered_ch_h_px": [
+        52.0,
+        52.0
+      ],
+      "calibrated_pre_psf_sw_px": [
+        3.56,
+        3.69
+      ],
+      "rendered_sw_px": [
+        4.7,
+        4.73
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "A",
+      "usage_count": 0
+    },
+    "writer_02": {
+      "casia_wid": "643",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "643-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗",
+        "察团”,不久前在内蒙古自治区乌拉特后旗境"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文化考",
+        "察团”,不久前在内蒙古自治区乌拉特后旗境内考察认为,乌"
+      ],
+      "raw_ch_h_px": [
+        77.0,
+        73.0
+      ],
+      "rendered_ch_h_px": [
+        52.0,
+        51.92
+      ],
+      "calibrated_pre_psf_sw_px": [
+        4.03,
+        3.59
+      ],
+      "rendered_sw_px": [
+        5.42,
+        4.71
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "A",
+      "usage_count": 2
+    },
+    "writer_03": {
+      "casia_wid": "778",
+      "archive": "HWDB2.2Test.zip",
+      "dgrl_file": "778-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文化考察团",
+        "久前在内蒙古自治区乌拉特后旗境内考察认为,乌拉特后"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文化考察团”,不",
+        "久前在内蒙古自治区乌拉特后旗境内考察认为,乌拉特后旗境内两"
+      ],
+      "raw_ch_h_px": [
+        80.0,
+        79.0
+      ],
+      "rendered_ch_h_px": [
+        55.32,
+        52.0
+      ],
+      "calibrated_pre_psf_sw_px": [
+        3.51,
+        3.53
+      ],
+      "rendered_sw_px": [
+        4.72,
+        4.69
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Test.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "B",
+      "usage_count": 1
+    },
+    "writer_04": {
+      "casia_wid": "626",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "626-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后",
+        "乌拉特后旗境内考察认为,乌拉特后旗境内两条并"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文化考察团”,不久前在内蒙古自治区",
+        "乌拉特后旗境内考察认为,乌拉特后旗境内两条并列且走向相似的汉外长城,是中国目前"
+      ],
+      "raw_ch_h_px": [
+        58.9,
+        62.91
+      ],
+      "rendered_ch_h_px": [
+        51.5,
+        51.91
+      ],
+      "calibrated_pre_psf_sw_px": [
+        3.8,
+        3.8
+      ],
+      "rendered_sw_px": [
+        5.35,
+        5.51
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "A",
+      "usage_count": 2
+    },
+    "writer_05": {
+      "casia_wid": "644",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "644-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文",
+        "在内蒙古自治区乌拉特后旗境内考察认为,乌拉特"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文化考察团”,不久前",
+        "在内蒙古自治区乌拉特后旗境内考察认为,乌拉特后旗内并列走向相似的汉"
+      ],
+      "raw_ch_h_px": [
+        64.15,
+        63.0
+      ],
+      "rendered_ch_h_px": [
+        52.5,
+        51.82
+      ],
+      "calibrated_pre_psf_sw_px": [
+        3.8,
+        3.8
+      ],
+      "rendered_sw_px": [
+        5.4,
+        5.42
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "B",
+      "usage_count": 0
+    },
+    "writer_06": {
+      "casia_wid": "784",
+      "archive": "HWDB2.2Test.zip",
+      "dgrl_file": "784-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成“乌拉特后旗",
+        "不久前在内蒙古自治区乌特后旗境内考"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成“乌拉特后旗历史文化考察团”",
+        "不久前在内蒙古自治区乌特后旗境内考察认为,乌特后境内两条"
+      ],
+      "raw_ch_h_px": [
+        66.5,
+        66.84
+      ],
+      "rendered_ch_h_px": [
+        52.31,
+        52.0
+      ],
+      "calibrated_pre_psf_sw_px": [
+        3.8,
+        3.8
+      ],
+      "rendered_sw_px": [
+        5.41,
+        5.35
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Test.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "C",
+      "usage_count": 1
+    },
+    "writer_07": {
+      "casia_wid": "659",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "659-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成的“乌拉",
+        "文化考察团”,不久前在内蒙古自治区乌"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史",
+        "文化考察团”,不久前在内蒙古自治区乌拉特后旗境"
+      ],
+      "raw_ch_h_px": [
+        71.0,
+        70.26
+      ],
+      "rendered_ch_h_px": [
+        52.5,
+        52.0
+      ],
+      "calibrated_pre_psf_sw_px": [
+        3.74,
+        3.75
+      ],
+      "rendered_sw_px": [
+        4.79,
+        4.77
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "A",
+      "usage_count": 0
+    },
+    "writer_08": {
+      "casia_wid": "661",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "661-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文",
+        "古自治区乌拉特后旗境内考察认为,乌拉特后旗"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文化考察团”,不久前在内蒙",
+        "古自治区乌拉特后旗境内考察认为,乌拉特后旗境内两条并列且走向相似的汉外长城"
+      ],
+      "raw_ch_h_px": [
+        60.0,
+        61.0
+      ],
+      "rendered_ch_h_px": [
+        52.2,
+        52.0
+      ],
+      "calibrated_pre_psf_sw_px": [
+        3.8,
+        3.8
+      ],
+      "rendered_sw_px": [
+        5.39,
+        5.37
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "B",
+      "usage_count": 2
+    },
+    "writer_09": {
+      "casia_wid": "649",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "649-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历",
+        "察团”,不久前在内蒙古自治区乌拉特后旗境内"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文化考",
+        "察团”,不久前在内蒙古自治区乌拉特后旗境内考察认为,乌"
+      ],
+      "raw_ch_h_px": [
+        76.5,
+        77.32
+      ],
+      "rendered_ch_h_px": [
+        52.73,
+        51.48
+      ],
+      "calibrated_pre_psf_sw_px": [
+        4.02,
+        3.81
+      ],
+      "rendered_sw_px": [
+        5.46,
+        5.13
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "C",
+      "usage_count": 0
+    },
+    "writer_10": {
+      "casia_wid": "624",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "624-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后",
+        "考察团”,不久前在内蒙古自治区乌拉特"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文化",
+        "考察团”,不久前在内蒙古自治区乌拉特后旗境内考察认为,乌"
+      ],
+      "raw_ch_h_px": [
+        73.0,
+        67.87
+      ],
+      "rendered_ch_h_px": [
+        51.5,
+        52.5
+      ],
+      "calibrated_pre_psf_sw_px": [
+        3.6,
+        3.8
+      ],
+      "rendered_sw_px": [
+        4.64,
+        5.34
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "A",
+      "usage_count": 1
+    },
+    "writer_11": {
+      "casia_wid": "631",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "631-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特",
+        "不久前在内蒙古自治区乌拉特后旗境内"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文化考察团,“",
+        "不久前在内蒙古自治区乌拉特后旗境内考察认为,乌拉特后旗境"
+      ],
+      "raw_ch_h_px": [
+        65.0,
+        59.0
+      ],
+      "rendered_ch_h_px": [
+        51.26,
+        51.66
+      ],
+      "calibrated_pre_psf_sw_px": [
+        3.8,
+        3.8
+      ],
+      "rendered_sw_px": [
+        5.4,
+        5.4
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "C",
+      "usage_count": 0
+    },
+    "writer_12": {
+      "casia_wid": "628",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "628-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特",
+        "内蒙古自治区乌拉特后旗境内考察认为,乌拉特后旗境内两条并"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文化考察团”,不久前在",
+        "内蒙古自治区乌拉特后旗境内考察认为,乌拉特后旗境内两条并列且走向相似"
+      ],
+      "raw_ch_h_px": [
+        80.0,
+        85.45
+      ],
+      "rendered_ch_h_px": [
+        53.0,
+        51.9
+      ],
+      "calibrated_pre_psf_sw_px": [
+        3.78,
+        3.58
+      ],
+      "rendered_sw_px": [
+        4.75,
+        4.77
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "B",
+      "usage_count": 2
+    },
+    "writer_13": {
+      "casia_wid": "660",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "660-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特",
+        "不久前在内蒙古自治区乌拉特后旗境内考"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文化考察团”,",
+        "不久前在内蒙古自治区乌拉特后旗境内考察认为,乌拉特后旗境内"
+      ],
+      "raw_ch_h_px": [
+        63.0,
+        64.0
+      ],
+      "rendered_ch_h_px": [
+        52.0,
+        52.0
+      ],
+      "calibrated_pre_psf_sw_px": [
+        3.8,
+        3.8
+      ],
+      "rendered_sw_px": [
+        5.38,
+        5.38
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "C",
+      "usage_count": 2
+    },
+    "writer_14": {
+      "casia_wid": "652",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "652-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗",
+        "在内蒙古自治区乌拉特后旗境内考察认"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文化考察团”,不久前",
+        "在内蒙古自治区乌拉特后旗境内考察认为,乌拉特后旗境内两条并列"
+      ],
+      "raw_ch_h_px": [
+        60.62,
+        59.62
+      ],
+      "rendered_ch_h_px": [
+        53.26,
+        52.0
+      ],
+      "calibrated_pre_psf_sw_px": [
+        3.8,
+        3.8
+      ],
+      "rendered_sw_px": [
+        5.54,
+        5.5
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "C",
+      "usage_count": 2
+    },
+    "writer_15": {
+      "casia_wid": "654",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "654-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗",
+        "在内蒙古自治区乌拉特后旗境内考察认为,"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文化考察团,”不久前",
+        "在内蒙古自治区乌拉特后旗境内考察认为,乌拉特后旗内两条并列且走向"
+      ],
+      "raw_ch_h_px": [
+        59.0,
+        65.0
+      ],
+      "rendered_ch_h_px": [
+        52.0,
+        53.0
+      ],
+      "calibrated_pre_psf_sw_px": [
+        3.8,
+        3.8
+      ],
+      "rendered_sw_px": [
+        5.49,
+        5.49
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "A",
+      "usage_count": 1
+    },
+    "writer_16": {
+      "casia_wid": "779",
+      "archive": "HWDB2.2Test.zip",
+      "dgrl_file": "779-P14.dgrl",
+      "page": "P14",
+      "lines_used": [
+        0,
+        1
+      ],
+      "displayed_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特",
+        "在内蒙古自治区乌拉特后旗境内考察认为,乌拉特后"
+      ],
+      "full_line_texts": [
+        "由中国考古界知名专家学者组成的“乌拉特后旗历史文化考察团”,不久前",
+        "在内蒙古自治区乌拉特后旗境内考察认为,乌拉特后旗境内两条并列"
+      ],
+      "raw_ch_h_px": [
+        74.08,
+        78.3
+      ],
+      "rendered_ch_h_px": [
+        52.0,
+        52.0
+      ],
+      "calibrated_pre_psf_sw_px": [
+        3.8,
+        3.8
+      ],
+      "rendered_sw_px": [
+        5.43,
+        5.45
+      ],
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Test.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "subregime": "B",
+      "usage_count": 0
+    }
+  },
+  "excerpts": {
+    "excerpt_01": {
+      "answer": "writer_12",
+      "casia_wid": "628",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "628-P16.dgrl",
+      "page": "P16",
+      "line_index": 8,
+      "char_start": 1,
+      "char_len": 4,
+      "verbatim_text": "次攻击下",
+      "full_line_text": "一次攻击下,就会全盘崩溃。”结论虽然有些残酷,但后来的事实",
+      "crop_x_span": [
+        48,
+        335
+      ],
+      "margin_gaps_px": [
+        16,
+        21
+      ],
+      "raw_ch_h_px": 68.5,
+      "rendered_ch_h_px": 53.0,
+      "calibrated_pre_psf_sw_px": 3.8,
+      "rendered_sw_px": 5.31,
+      "ref_dgrl_file": "628-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Crisp slender upward-tilted horizontals (kangjian), tapered left-falling pie exits, compact sharp zhe corners in '次/攻/击', and tidy vertical stem drops matching writer_12 (w628)'s '考/专/学/察'",
+      "proof_file": "excerpt_01_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    },
+    "excerpt_02": {
+      "answer": "writer_04",
+      "casia_wid": "626",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "626-P18.dgrl",
+      "page": "P18",
+      "line_index": 5,
+      "char_start": 26,
+      "char_len": 4,
+      "verbatim_text": "制定政策",
+      "full_line_text": "势,培育特色经济作为参与世界竞争的突破口,因势利导,制定政策,完善措施,强力推",
+      "crop_x_span": [
+        1383,
+        1653
+      ],
+      "margin_gaps_px": [
+        25,
+        28
+      ],
+      "raw_ch_h_px": 67.0,
+      "rendered_ch_h_px": 51.87,
+      "calibrated_pre_psf_sw_px": 3.8,
+      "rendered_sw_px": 5.47,
+      "ref_dgrl_file": "626-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Balanced upright structural symmetry, deliberate roof-dot bao-gai-tou in '定' matching '家/察', crisp vertical gou hooks in '制' matching '学/特', and tight square enclosures matching writer_04 (w626)'s '国/古/后'",
+      "proof_file": "excerpt_02_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    },
+    "excerpt_03": {
+      "answer": "writer_14",
+      "casia_wid": "652",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "652-P15.dgrl",
+      "page": "P15",
+      "line_index": 6,
+      "char_start": 18,
+      "char_len": 4,
+      "verbatim_text": "日本研究",
+      "full_line_text": "据日本《东京新闻》网站22日报道说,日本研究人员从十字花科植",
+      "crop_x_span": [
+        1112,
+        1428
+      ],
+      "margin_gaps_px": [
+        31,
+        28
+      ],
+      "raw_ch_h_px": 55.0,
+      "rendered_ch_h_px": 52.0,
+      "calibrated_pre_psf_sw_px": 3.8,
+      "rendered_sw_px": 5.5,
+      "ref_dgrl_file": "652-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Assertive angular horizontal-to-vertical zhe turns in '日/研', expressive wide sweeping diagonals in '本/究', and slight left-extending base strokes matching writer_14 (w652)'s '国/古/成/察'",
+      "proof_file": "excerpt_03_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    },
+    "excerpt_04": {
+      "answer": "writer_08",
+      "casia_wid": "661",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "661-P16.dgrl",
+      "page": "P16",
+      "line_index": 7,
+      "char_start": 27,
+      "char_len": 4,
+      "verbatim_text": "结论虽然",
+      "full_line_text": "而它的海军,在外国舰队的第一次攻击下,就会全盘崩溃。”结论虽然有些",
+      "crop_x_span": [
+        1700,
+        1983
+      ],
+      "margin_gaps_px": [
+        25,
+        20
+      ],
+      "raw_ch_h_px": 63.0,
+      "rendered_ch_h_px": 52.0,
+      "calibrated_pre_psf_sw_px": 3.74,
+      "rendered_sw_px": 4.67,
+      "ref_dgrl_file": "661-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Compact square-bodied rhythm, tightly looped jiao-si radical in '结' matching '组', dense rounded-corner enclosures in '论/虽', and brisk four-dot base cadence matching writer_08 (w661)'s '国/古/考/察'",
+      "proof_file": "excerpt_04_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    },
+    "excerpt_05": {
+      "answer": "writer_02",
+      "casia_wid": "643",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "643-P18.dgrl",
+      "page": "P18",
+      "line_index": 8,
+      "char_start": 7,
+      "char_len": 4,
+      "verbatim_text": "强力推进",
+      "full_line_text": "策,完善措施,强力推进,走出了一条发展特色经济的新",
+      "crop_x_span": [
+        570,
+        956
+      ],
+      "margin_gaps_px": [
+        30,
+        37
+      ],
+      "raw_ch_h_px": 67.0,
+      "rendered_ch_h_px": 52.06,
+      "calibrated_pre_psf_sw_px": 3.8,
+      "rendered_sw_px": 5.54,
+      "ref_dgrl_file": "643-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Open evenly-proportioned running-regular ductus with broad heng-zhe-gou curves in '强/力' matching '考/内/为', smooth zou-zhi sweep in '进', and clean rightward dot stops matching writer_02 (w643)'s '家/察/境'",
+      "proof_file": "excerpt_05_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    },
+    "excerpt_06": {
+      "answer": "writer_13",
+      "casia_wid": "660",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "660-P15.dgrl",
+      "page": "P15",
+      "line_index": 3,
+      "char_start": 13,
+      "char_len": 4,
+      "verbatim_text": "会引发一",
+      "full_line_text": "湖泊和人一样,“营养过剩”会引发一系列“健康”问题。如果富含",
+      "crop_x_span": [
+        825,
+        1067
+      ],
+      "margin_gaps_px": [
+        26,
+        22
+      ],
+      "raw_ch_h_px": 56.0,
+      "rendered_ch_h_px": 52.16,
+      "calibrated_pre_psf_sw_px": 3.8,
+      "rendered_sw_px": 5.26,
+      "ref_dgrl_file": "660-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Distinctive soft rounded shoulder turns in '引/发' matching '国/考/学/内', gentle forward-flowing slant rhythm, and open trailing horizontal curve in '一' matching writer_13 (w660)'s '成/为/认'",
+      "proof_file": "excerpt_06_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    },
+    "excerpt_07": {
+      "answer": "writer_10",
+      "casia_wid": "624",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "624-P16.dgrl",
+      "page": "P16",
+      "line_index": 10,
+      "char_start": 9,
+      "char_len": 4,
+      "verbatim_text": "就会全盘",
+      "full_line_text": "队的第一次攻击下,就会全盘崩溃。”结论虽然有些残",
+      "crop_x_span": [
+        742,
+        1101
+      ],
+      "margin_gaps_px": [
+        28,
+        28
+      ],
+      "raw_ch_h_px": 77.5,
+      "rendered_ch_h_px": 52.14,
+      "calibrated_pre_psf_sw_px": 3.8,
+      "rendered_sw_px": 5.32,
+      "ref_dgrl_file": "624-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Calm grounded horizontal strokes with flat-seated base enclosures in '全/盘' matching '由/国/古/团', balanced roof-like ren tops in '会/全' matching '考/家', and soft dot-flick terminations of writer_10 (w624)",
+      "proof_file": "excerpt_07_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    },
+    "excerpt_08": {
+      "answer": "writer_06",
+      "casia_wid": "784",
+      "archive": "HWDB2.2Test.zip",
+      "dgrl_file": "784-P17.dgrl",
+      "page": "P17",
+      "line_index": 4,
+      "char_start": 14,
+      "char_len": 4,
+      "verbatim_text": "算机网络",
+      "full_line_text": "够攻击美国攻击美军的通讯和计算机网络,这对正在",
+      "crop_x_span": [
+        1324,
+        1755
+      ],
+      "margin_gaps_px": [
+        24,
+        39
+      ],
+      "raw_ch_h_px": 85.5,
+      "rendered_ch_h_px": 51.83,
+      "calibrated_pre_psf_sw_px": 3.62,
+      "rendered_sw_px": 4.91,
+      "ref_dgrl_file": "784-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Test.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Lively forward-tilting angular corners in '算/机/网' matching '国/古/拉/特', energetic upward-hooked jiao-si loops in '网/络' matching '组', and crisp compact right-hand enclosures of writer_06 (w784)",
+      "proof_file": "excerpt_08_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    },
+    "excerpt_09": {
+      "answer": "writer_15",
+      "casia_wid": "654",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "654-P16.dgrl",
+      "page": "P16",
+      "line_index": 9,
+      "char_start": 1,
+      "char_len": 4,
+      "verbatim_text": "一个星期",
+      "full_line_text": "怕一个星期,而它的海军,在外国舰队的第一次攻击下,就",
+      "crop_x_span": [
+        91,
+        403
+      ],
+      "margin_gaps_px": [
+        28,
+        30
+      ],
+      "raw_ch_h_px": 83.0,
+      "rendered_ch_h_px": 49.34,
+      "calibrated_pre_psf_sw_px": 3.63,
+      "rendered_sw_px": 5.05,
+      "ref_dgrl_file": "654-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Steady straight-backed vertical stems in '个/星/期' matching '中/古/自/治', tidy rectangular ri/yue enclosures matching '由/国/内', and crisp detached horizontal strokes of writer_15 (w654)",
+      "proof_file": "excerpt_09_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    },
+    "excerpt_10": {
+      "answer": "writer_12",
+      "casia_wid": "628",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "628-P17.dgrl",
+      "page": "P17",
+      "line_index": 1,
+      "char_start": 20,
+      "char_len": 4,
+      "verbatim_text": "了美众议",
+      "full_line_text": "帮办理查德·劳利斯,带领美军高级将领参加了美众议院武装部",
+      "crop_x_span": [
+        1491,
+        1759
+      ],
+      "margin_gaps_px": [
+        21,
+        20
+      ],
+      "raw_ch_h_px": 83.0,
+      "rendered_ch_h_px": 52.5,
+      "calibrated_pre_psf_sw_px": 3.75,
+      "rendered_sw_px": 4.75,
+      "ref_dgrl_file": "628-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Second independent page (P17) specimen matching writer_12 (w628)'s slender high-tilted horizontals, sharp compact hooks in '了/美', brisk three-part ren/yan strokes in '众/议', and clean entry flicks in '专/学/旗'",
+      "proof_file": "excerpt_10_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    },
+    "excerpt_11": {
+      "answer": "writer_03",
+      "casia_wid": "778",
+      "archive": "HWDB2.2Test.zip",
+      "dgrl_file": "778-P15.dgrl",
+      "page": "P15",
+      "line_index": 0,
+      "char_start": 10,
+      "char_len": 5,
+      "verbatim_text": "开发出一种",
+      "full_line_text": "日本三得利公司日前宣布开发出一种利用植物净化水质的新方法",
+      "crop_x_span": [
+        733,
+        1051
+      ],
+      "margin_gaps_px": [
+        13,
+        21
+      ],
+      "raw_ch_h_px": 82.16,
+      "rendered_ch_h_px": 52.0,
+      "calibrated_pre_psf_sw_px": 3.8,
+      "rendered_sw_px": 5.15,
+      "ref_dgrl_file": "778-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Test.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Taut slightly condensed vertical proportions in '开/出/种' matching '由/中/古/界', brisk hooked diagonal sweeps in '发', and tight linked inner-stroke transitions matching writer_03 (w778)'s '学/察/特'",
+      "proof_file": "excerpt_11_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    },
+    "excerpt_12": {
+      "answer": "writer_08",
+      "casia_wid": "661",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "661-P18.dgrl",
+      "page": "P18",
+      "line_index": 2,
+      "char_start": 2,
+      "char_len": 5,
+      "verbatim_text": "品得到张扬",
+      "full_line_text": "的产品得到张扬。在全国县域经济发展呈现出百舸争流、千帆竞发之势的今天。能",
+      "crop_x_span": [
+        98,
+        469
+      ],
+      "margin_gaps_px": [
+        12,
+        15
+      ],
+      "raw_ch_h_px": 58.8,
+      "rendered_ch_h_px": 51.24,
+      "calibrated_pre_psf_sw_px": 3.78,
+      "rendered_sw_px": 4.84,
+      "ref_dgrl_file": "661-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Second independent page (P18) specimen matching writer_08 (w661)'s compact stacked kou enclosures in '品', brisk rightward-flicked gong/shou strokes in '张/扬' matching '拉/特', and dense balanced core rhythm",
+      "proof_file": "excerpt_12_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    },
+    "excerpt_13": {
+      "answer": "writer_14",
+      "casia_wid": "652",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "652-P17.dgrl",
+      "page": "P17",
+      "line_index": 5,
+      "char_start": 12,
+      "char_len": 5,
+      "verbatim_text": "网络战威胁",
+      "full_line_text": "有评论认为,美军强调中国网络战威胁,只不过是借口,事实证明,",
+      "crop_x_span": [
+        898,
+        1292
+      ],
+      "margin_gaps_px": [
+        19,
+        32
+      ],
+      "raw_ch_h_px": 57.0,
+      "rendered_ch_h_px": 53.0,
+      "calibrated_pre_psf_sw_px": 3.8,
+      "rendered_sw_px": 5.56,
+      "ref_dgrl_file": "652-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Second independent page (P17) specimen matching writer_14 (w652)'s assertive angular zhe corners in '网/络', expressive wide sweeping ge/xie-gou diagonals in '战/威' matching '成/考', and firm entry pressure",
+      "proof_file": "excerpt_13_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    },
+    "excerpt_14": {
+      "answer": "writer_02",
+      "casia_wid": "643",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "643-P17.dgrl",
+      "page": "P17",
+      "line_index": 7,
+      "char_start": 1,
+      "char_len": 5,
+      "verbatim_text": "联合司令部",
+      "full_line_text": "战联合司令部,而且努力打造自己的“黑客部队”。",
+      "crop_x_span": [
+        84,
+        545
+      ],
+      "margin_gaps_px": [
+        21,
+        32
+      ],
+      "raw_ch_h_px": 63.0,
+      "rendered_ch_h_px": 52.0,
+      "calibrated_pre_psf_sw_px": 3.8,
+      "rendered_sw_px": 5.3,
+      "ref_dgrl_file": "643-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Second independent page (P17) specimen matching writer_02 (w643)'s broad open heng-zhe-gou in '司/部' matching '考/内/为', evenly spaced upright ear/mouth radicals in '联/合', and clean terminal pauses",
+      "proof_file": "excerpt_14_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    },
+    "excerpt_15": {
+      "answer": "writer_04",
+      "casia_wid": "626",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "626-P15.dgrl",
+      "page": "P15",
+      "line_index": 3,
+      "char_start": 5,
+      "char_len": 5,
+      "verbatim_text": "水排入湖泊",
+      "full_line_text": "的工农业污水排入湖泊,就会导致湖水“营养过剩”,水中微生物过度繁殖,水质",
+      "crop_x_span": [
+        347,
+        694
+      ],
+      "margin_gaps_px": [
+        24,
+        21
+      ],
+      "raw_ch_h_px": 58.0,
+      "rendered_ch_h_px": 52.8,
+      "calibrated_pre_psf_sw_px": 3.8,
+      "rendered_sw_px": 5.52,
+      "ref_dgrl_file": "626-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Second independent page (P15) specimen matching writer_04 (w626)'s crisp vertical hook in '水' matching '学/特', balanced upright symmetry in '排/湖/泊', and clean compact enclosures matching '国/古/后'",
+      "proof_file": "excerpt_15_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    },
+    "excerpt_16": {
+      "answer": "writer_13",
+      "casia_wid": "660",
+      "archive": "HWDB2.2Train.zip",
+      "dgrl_file": "660-P16.dgrl",
+      "page": "P16",
+      "line_index": 3,
+      "char_start": 1,
+      "char_len": 5,
+      "verbatim_text": "支军心涣散",
+      "full_line_text": "一支军心涣散、士气低落、命令不畅的军队,怎么可能有战斗力,又怎么谈得",
+      "crop_x_span": [
+        49,
+        386
+      ],
+      "margin_gaps_px": [
+        16,
+        13
+      ],
+      "raw_ch_h_px": 61.0,
+      "rendered_ch_h_px": 53.0,
+      "calibrated_pre_psf_sw_px": 3.8,
+      "rendered_sw_px": 5.24,
+      "ref_dgrl_file": "660-P14.dgrl",
+      "source_url": "https://nlpr.ia.ac.cn/databases/Download/Offline/TextlineData/HWDB2.2Train.zip",
+      "dataset_page": "https://nlpr.ia.ac.cn/databases/handwriting/Offline_database.html",
+      "creator": "Cheng-Lin Liu, Fei Yin, Da-Han Wang & Qiu-Feng Wang (NLPR / Institute of Automation, Chinese Academy of Sciences — CASIA-HWDB2.2)",
+      "visual_cue": "Second independent page (P16) specimen matching writer_13 (w660)'s soft rounded top covers in '军/散' matching '国/考/学', flowing open curved base in '心' matching '成/为', and smooth stroke-to-stroke transitions",
+      "proof_file": "excerpt_16_reveal.jpg",
+      "shared_chars_with_any_ref": []
+    }
+  }
+}

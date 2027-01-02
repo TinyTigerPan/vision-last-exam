@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/comm-hanzi-ductus-001"
+version = "0.1.0"
+description = "Attribute 16 ultra-short 4-to-5-character Simplified Chinese neat Xingkai handwriting excerpts (cross-page, zero shared characters with references, zero-rotation height/stroke-width/contrast/PSF standardized) to 16 homogeneous CASIA-HWDB2.2 reference writers with repeat authors and 6 unused homologous distractors."
+keywords = ["vle", "superhuman-vision", "micro-perception", "handwriting", "chinese", "hanzi", "ductus", "writer-attribution", "casia-hwdb", "D11"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "nlpr-casia"
+source_id = "CASIA-HWDB2.2-BundleC-P14-P18"
+source_license = "CASIA-HWDB-Academic-Research"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 32
+image_resolution = "1240x240, 440x124"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 16/16 cross-page zero-shared-character blind Hanzi excerpts match their exact source writer ID among writer_01..writer_16 (non-bijective: repeats allowed, 6 unused homologous distractors)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

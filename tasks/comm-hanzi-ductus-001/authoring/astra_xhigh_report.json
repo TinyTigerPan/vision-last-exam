@@ -1,0 +1,105 @@
+{
+  "task_id": "comm-hanzi-ductus-001",
+  "reward": 0,
+  "exact_match": false,
+  "correct": 13,
+  "total": 16,
+  "accuracy": 0.8125,
+  "error": null,
+  "per_excerpt": {
+    "excerpt_01": {
+      "predicted": "writer_12",
+      "exact_match": true
+    },
+    "excerpt_02": {
+      "predicted": "writer_05",
+      "exact_match": false
+    },
+    "excerpt_03": {
+      "predicted": "writer_14",
+      "exact_match": true
+    },
+    "excerpt_04": {
+      "predicted": "writer_08",
+      "exact_match": true
+    },
+    "excerpt_05": {
+      "predicted": "writer_10",
+      "exact_match": false
+    },
+    "excerpt_06": {
+      "predicted": "writer_13",
+      "exact_match": true
+    },
+    "excerpt_07": {
+      "predicted": "writer_11",
+      "exact_match": false
+    },
+    "excerpt_08": {
+      "predicted": "writer_06",
+      "exact_match": true
+    },
+    "excerpt_09": {
+      "predicted": "writer_15",
+      "exact_match": true
+    },
+    "excerpt_10": {
+      "predicted": "writer_12",
+      "exact_match": true
+    },
+    "excerpt_11": {
+      "predicted": "writer_03",
+      "exact_match": true
+    },
+    "excerpt_12": {
+      "predicted": "writer_08",
+      "exact_match": true
+    },
+    "excerpt_13": {
+      "predicted": "writer_14",
+      "exact_match": true
+    },
+    "excerpt_14": {
+      "predicted": "writer_02",
+      "exact_match": true
+    },
+    "excerpt_15": {
+      "predicted": "writer_04",
+      "exact_match": true
+    },
+    "excerpt_16": {
+      "predicted": "writer_13",
+      "exact_match": true
+    }
+  },
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "run_id": "astra-xhigh-1798831999",
+  "label": "GPT-6.3 Astra (xhigh) 盲测",
+  "exit_code": 0,
+  "timed_out": false,
+  "duration_sec": 1505.2,
+  "timestamp": 1798833505.234345,
+  "agent_summary": "Saved and validated [answer.json](./workspace/answer.json) with all 16 attributions and 12 distinct predicted writers.\n\n**Predicted writer IDs**, in excerpt order from 01 through 16:\n\n`12, 05, 14, 08, 10, 13, 11, 06, 15, 12, 03, 08, 14, 02, 04, 13`\n\nThe strongest matching features were horizontal tilt, hook geometry, stroke endings, and relative pressure patterns. Excerpts 05 and 07 remain the most uncertain.\n\nThe JSON passes all structural and UTF-8 validation checks. Ground-truth accuracy remains unverified.",
+  "predictions": {
+    "attributions": {
+      "excerpt_01": "writer_12",
+      "excerpt_02": "writer_05",
+      "excerpt_03": "writer_14",
+      "excerpt_04": "writer_08",
+      "excerpt_05": "writer_10",
+      "excerpt_06": "writer_13",
+      "excerpt_07": "writer_11",
+      "excerpt_08": "writer_06",
+      "excerpt_09": "writer_15",
+      "excerpt_10": "writer_12",
+      "excerpt_11": "writer_03",
+      "excerpt_12": "writer_08",
+      "excerpt_13": "writer_14",
+      "excerpt_14": "writer_02",
+      "excerpt_15": "writer_04",
+      "excerpt_16": "writer_13"
+    }
+  },
+  "harness": "Codex CLI (airgapped workspace-write sandbox, web_search=0, Python/NumPy/SciPy/OpenCV/PIL enabled)"
+}
